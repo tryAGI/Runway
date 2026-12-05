@@ -27,6 +27,26 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
+        AdCampaignSetupCancelled,
+        /// <summary>
+        ///
+        /// </summary>
+        AdCampaignSetupConfirmed,
+        /// <summary>
+        ///
+        /// </summary>
+        AdCampaignSetupDiscarded,
+        /// <summary>
+        ///
+        /// </summary>
+        AdCampaignSetupDrafted,
+        /// <summary>
+        ///
+        /// </summary>
+        AdCampaignSetupRetried,
+        /// <summary>
+        ///
+        /// </summary>
         AdConnectionAuthorizationStarted,
         /// <summary>
         ///
@@ -44,6 +64,10 @@ namespace Runway
         ///
         /// </summary>
         AdCreativeArchived,
+        /// <summary>
+        ///
+        /// </summary>
+        AdCreativeCopyUpdated,
         /// <summary>
         ///
         /// </summary>
@@ -75,7 +99,35 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
+        AdStatusChanged,
+        /// <summary>
+        ///
+        /// </summary>
         AdWorkspaceOnboardingUpdated,
+        /// <summary>
+        ///
+        /// </summary>
+        AgentArtifactCommentCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        AgentArtifactCommentDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        AgentArtifactCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        AgentArtifactSessionAttached,
+        /// <summary>
+        ///
+        /// </summary>
+        AgentArtifactSessionDetached,
+        /// <summary>
+        ///
+        /// </summary>
+        AgentArtifactVersionSaved,
         /// <summary>
         ///
         /// </summary>
@@ -128,6 +180,66 @@ namespace Runway
         ///
         /// </summary>
         AppStudioAiRunOpened,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppCoOwnerChanged,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppCreated,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppDeleted,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppPublished,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppRenamed,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppRunwayAccessGranted,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppRunwayAccessRevoked,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppSecretChanged,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioAppVisibilityChanged,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioConnectorAppGranted,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioConnectorAppRevoked,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioConnectorConnected,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioConnectorDisconnected,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioConnectorPolicyChanged,
+        /// <summary>
+        ///
+        /// </summary>
+        AppStudioConnectorToolCalled,
         /// <summary>
         ///
         /// </summary>
@@ -192,6 +304,10 @@ namespace Runway
         ///
         /// </summary>
         CommentRestoredByModerator,
+        /// <summary>
+        ///
+        /// </summary>
+        CreditsGranted,
         /// <summary>
         ///
         /// </summary>
@@ -307,6 +423,10 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
+        PromotionCreditsGranted,
+        /// <summary>
+        ///
+        /// </summary>
         SSOConfigCreated,
         /// <summary>
         ///
@@ -331,11 +451,19 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
+        SessionMadePrivateByAdmin,
+        /// <summary>
+        ///
+        /// </summary>
         SessionShared,
         /// <summary>
         ///
         /// </summary>
         SessionUnshared,
+        /// <summary>
+        ///
+        /// </summary>
+        SpendCapAmountChanged,
         /// <summary>
         ///
         /// </summary>
@@ -462,11 +590,17 @@ namespace Runway
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AccountLinkDeleted => "AccountLinkDeleted",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdAccountSelectionUpdated => "AdAccountSelectionUpdated",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdAccountSyncRequested => "AdAccountSyncRequested",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupCancelled => "AdCampaignSetupCancelled",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupConfirmed => "AdCampaignSetupConfirmed",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupDiscarded => "AdCampaignSetupDiscarded",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupDrafted => "AdCampaignSetupDrafted",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupRetried => "AdCampaignSetupRetried",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdConnectionAuthorizationStarted => "AdConnectionAuthorizationStarted",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdConnectionConnected => "AdConnectionConnected",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdConnectionDisconnected => "AdConnectionDisconnected",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeApprovalRevoked => "AdCreativeApprovalRevoked",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeArchived => "AdCreativeArchived",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeCopyUpdated => "AdCreativeCopyUpdated",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeReviewCancelled => "AdCreativeReviewCancelled",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeReviewDecided => "AdCreativeReviewDecided",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeReviewSubmitted => "AdCreativeReviewSubmitted",
@@ -474,7 +608,14 @@ namespace Runway
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdPublishBatchCancelled => "AdPublishBatchCancelled",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdPublishBatchQueued => "AdPublishBatchQueued",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdPublishBatchRetried => "AdPublishBatchRetried",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AdStatusChanged => "AdStatusChanged",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AdWorkspaceOnboardingUpdated => "AdWorkspaceOnboardingUpdated",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactCommentCreated => "AgentArtifactCommentCreated",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactCommentDeleted => "AgentArtifactCommentDeleted",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactCreated => "AgentArtifactCreated",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactSessionAttached => "AgentArtifactSessionAttached",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactSessionDetached => "AgentArtifactSessionDetached",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactVersionSaved => "AgentArtifactVersionSaved",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AgentConnectorAssetExported => "AgentConnectorAssetExported",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AgentConnectorConnected => "AgentConnectorConnected",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AgentConnectorDisconnected => "AgentConnectorDisconnected",
@@ -488,6 +629,21 @@ namespace Runway
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AgentSessionShared => "AgentSessionShared",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AgentSessionUnshared => "AgentSessionUnshared",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAiRunOpened => "AppStudioAiRunOpened",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppCoOwnerChanged => "AppStudioAppCoOwnerChanged",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppCreated => "AppStudioAppCreated",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppDeleted => "AppStudioAppDeleted",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppPublished => "AppStudioAppPublished",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppRenamed => "AppStudioAppRenamed",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppRunwayAccessGranted => "AppStudioAppRunwayAccessGranted",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppRunwayAccessRevoked => "AppStudioAppRunwayAccessRevoked",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppSecretChanged => "AppStudioAppSecretChanged",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppVisibilityChanged => "AppStudioAppVisibilityChanged",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorAppGranted => "AppStudioConnectorAppGranted",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorAppRevoked => "AppStudioConnectorAppRevoked",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorConnected => "AppStudioConnectorConnected",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorDisconnected => "AppStudioConnectorDisconnected",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorPolicyChanged => "AppStudioConnectorPolicyChanged",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorToolCalled => "AppStudioConnectorToolCalled",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AssetCreated => "AssetCreated",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AssetDeleted => "AssetDeleted",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.AssetDownloaded => "AssetDownloaded",
@@ -504,6 +660,7 @@ namespace Runway
                 GetOrganizationWebappAuditLogsResponseDataItemAction.CommentRemovalReasonChanged => "CommentRemovalReasonChanged",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.CommentRemovedByModerator => "CommentRemovedByModerator",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.CommentRestoredByModerator => "CommentRestoredByModerator",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.CreditsGranted => "CreditsGranted",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.CreditsTransferred => "CreditsTransferred",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.EmailChangeRequested => "EmailChangeRequested",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.EmailChanged => "EmailChanged",
@@ -532,14 +689,17 @@ namespace Runway
                 GetOrganizationWebappAuditLogsResponseDataItemAction.PermissionGranted => "PermissionGranted",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.PermissionRevoked => "PermissionRevoked",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.PermissionUpdated => "PermissionUpdated",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.PromotionCreditsGranted => "PromotionCreditsGranted",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SSOConfigCreated => "SSOConfigCreated",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SSODomainRegistrationCloned => "SSODomainRegistrationCloned",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SSOLogin => "SSOLogin",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SSOUserAutoAddedToTeam => "SSOUserAutoAddedToTeam",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SSOUserProvisioned => "SSOUserProvisioned",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SeatsTransferred => "SeatsTransferred",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.SessionMadePrivateByAdmin => "SessionMadePrivateByAdmin",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SessionShared => "SessionShared",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SessionUnshared => "SessionUnshared",
+                GetOrganizationWebappAuditLogsResponseDataItemAction.SpendCapAmountChanged => "SpendCapAmountChanged",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.StudioSessionOpened => "StudioSessionOpened",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SubscriptionCancelled => "SubscriptionCancelled",
                 GetOrganizationWebappAuditLogsResponseDataItemAction.SubscriptionPlanSwitched => "SubscriptionPlanSwitched",
@@ -581,11 +741,17 @@ namespace Runway
                 "AccountLinkDeleted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AccountLinkDeleted,
                 "AdAccountSelectionUpdated" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdAccountSelectionUpdated,
                 "AdAccountSyncRequested" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdAccountSyncRequested,
+                "AdCampaignSetupCancelled" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupCancelled,
+                "AdCampaignSetupConfirmed" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupConfirmed,
+                "AdCampaignSetupDiscarded" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupDiscarded,
+                "AdCampaignSetupDrafted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupDrafted,
+                "AdCampaignSetupRetried" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCampaignSetupRetried,
                 "AdConnectionAuthorizationStarted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdConnectionAuthorizationStarted,
                 "AdConnectionConnected" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdConnectionConnected,
                 "AdConnectionDisconnected" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdConnectionDisconnected,
                 "AdCreativeApprovalRevoked" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeApprovalRevoked,
                 "AdCreativeArchived" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeArchived,
+                "AdCreativeCopyUpdated" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeCopyUpdated,
                 "AdCreativeReviewCancelled" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeReviewCancelled,
                 "AdCreativeReviewDecided" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeReviewDecided,
                 "AdCreativeReviewSubmitted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdCreativeReviewSubmitted,
@@ -593,7 +759,14 @@ namespace Runway
                 "AdPublishBatchCancelled" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdPublishBatchCancelled,
                 "AdPublishBatchQueued" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdPublishBatchQueued,
                 "AdPublishBatchRetried" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdPublishBatchRetried,
+                "AdStatusChanged" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdStatusChanged,
                 "AdWorkspaceOnboardingUpdated" => GetOrganizationWebappAuditLogsResponseDataItemAction.AdWorkspaceOnboardingUpdated,
+                "AgentArtifactCommentCreated" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactCommentCreated,
+                "AgentArtifactCommentDeleted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactCommentDeleted,
+                "AgentArtifactCreated" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactCreated,
+                "AgentArtifactSessionAttached" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactSessionAttached,
+                "AgentArtifactSessionDetached" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactSessionDetached,
+                "AgentArtifactVersionSaved" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentArtifactVersionSaved,
                 "AgentConnectorAssetExported" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentConnectorAssetExported,
                 "AgentConnectorConnected" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentConnectorConnected,
                 "AgentConnectorDisconnected" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentConnectorDisconnected,
@@ -607,6 +780,21 @@ namespace Runway
                 "AgentSessionShared" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentSessionShared,
                 "AgentSessionUnshared" => GetOrganizationWebappAuditLogsResponseDataItemAction.AgentSessionUnshared,
                 "AppStudioAiRunOpened" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAiRunOpened,
+                "AppStudioAppCoOwnerChanged" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppCoOwnerChanged,
+                "AppStudioAppCreated" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppCreated,
+                "AppStudioAppDeleted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppDeleted,
+                "AppStudioAppPublished" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppPublished,
+                "AppStudioAppRenamed" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppRenamed,
+                "AppStudioAppRunwayAccessGranted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppRunwayAccessGranted,
+                "AppStudioAppRunwayAccessRevoked" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppRunwayAccessRevoked,
+                "AppStudioAppSecretChanged" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppSecretChanged,
+                "AppStudioAppVisibilityChanged" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioAppVisibilityChanged,
+                "AppStudioConnectorAppGranted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorAppGranted,
+                "AppStudioConnectorAppRevoked" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorAppRevoked,
+                "AppStudioConnectorConnected" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorConnected,
+                "AppStudioConnectorDisconnected" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorDisconnected,
+                "AppStudioConnectorPolicyChanged" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorPolicyChanged,
+                "AppStudioConnectorToolCalled" => GetOrganizationWebappAuditLogsResponseDataItemAction.AppStudioConnectorToolCalled,
                 "AssetCreated" => GetOrganizationWebappAuditLogsResponseDataItemAction.AssetCreated,
                 "AssetDeleted" => GetOrganizationWebappAuditLogsResponseDataItemAction.AssetDeleted,
                 "AssetDownloaded" => GetOrganizationWebappAuditLogsResponseDataItemAction.AssetDownloaded,
@@ -623,6 +811,7 @@ namespace Runway
                 "CommentRemovalReasonChanged" => GetOrganizationWebappAuditLogsResponseDataItemAction.CommentRemovalReasonChanged,
                 "CommentRemovedByModerator" => GetOrganizationWebappAuditLogsResponseDataItemAction.CommentRemovedByModerator,
                 "CommentRestoredByModerator" => GetOrganizationWebappAuditLogsResponseDataItemAction.CommentRestoredByModerator,
+                "CreditsGranted" => GetOrganizationWebappAuditLogsResponseDataItemAction.CreditsGranted,
                 "CreditsTransferred" => GetOrganizationWebappAuditLogsResponseDataItemAction.CreditsTransferred,
                 "EmailChangeRequested" => GetOrganizationWebappAuditLogsResponseDataItemAction.EmailChangeRequested,
                 "EmailChanged" => GetOrganizationWebappAuditLogsResponseDataItemAction.EmailChanged,
@@ -651,14 +840,17 @@ namespace Runway
                 "PermissionGranted" => GetOrganizationWebappAuditLogsResponseDataItemAction.PermissionGranted,
                 "PermissionRevoked" => GetOrganizationWebappAuditLogsResponseDataItemAction.PermissionRevoked,
                 "PermissionUpdated" => GetOrganizationWebappAuditLogsResponseDataItemAction.PermissionUpdated,
+                "PromotionCreditsGranted" => GetOrganizationWebappAuditLogsResponseDataItemAction.PromotionCreditsGranted,
                 "SSOConfigCreated" => GetOrganizationWebappAuditLogsResponseDataItemAction.SSOConfigCreated,
                 "SSODomainRegistrationCloned" => GetOrganizationWebappAuditLogsResponseDataItemAction.SSODomainRegistrationCloned,
                 "SSOLogin" => GetOrganizationWebappAuditLogsResponseDataItemAction.SSOLogin,
                 "SSOUserAutoAddedToTeam" => GetOrganizationWebappAuditLogsResponseDataItemAction.SSOUserAutoAddedToTeam,
                 "SSOUserProvisioned" => GetOrganizationWebappAuditLogsResponseDataItemAction.SSOUserProvisioned,
                 "SeatsTransferred" => GetOrganizationWebappAuditLogsResponseDataItemAction.SeatsTransferred,
+                "SessionMadePrivateByAdmin" => GetOrganizationWebappAuditLogsResponseDataItemAction.SessionMadePrivateByAdmin,
                 "SessionShared" => GetOrganizationWebappAuditLogsResponseDataItemAction.SessionShared,
                 "SessionUnshared" => GetOrganizationWebappAuditLogsResponseDataItemAction.SessionUnshared,
+                "SpendCapAmountChanged" => GetOrganizationWebappAuditLogsResponseDataItemAction.SpendCapAmountChanged,
                 "StudioSessionOpened" => GetOrganizationWebappAuditLogsResponseDataItemAction.StudioSessionOpened,
                 "SubscriptionCancelled" => GetOrganizationWebappAuditLogsResponseDataItemAction.SubscriptionCancelled,
                 "SubscriptionPlanSwitched" => GetOrganizationWebappAuditLogsResponseDataItemAction.SubscriptionPlanSwitched,
