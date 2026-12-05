@@ -83,6 +83,12 @@ namespace Runway
         public global::Runway.CreateGenerateVideoRequestInputContentModeration? ContentModeration { get; set; }
 
         /// <summary>
+        /// Request 10-bit HDR output. Only HDR-capable models are eligible; use 1080p or 4k resolution. Additional charges apply.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("hdr")]
+        public bool? Hdr { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -127,6 +133,9 @@ namespace Runway
         /// <param name="contentModeration">
         /// Settings that affect the behavior of the content moderation system.
         /// </param>
+        /// <param name="hdr">
+        /// Request 10-bit HDR output. Only HDR-capable models are eligible; use 1080p or 4k resolution. Additional charges apply.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -142,7 +151,8 @@ namespace Runway
             global::Runway.CreateGenerateVideoRequestInputResolution? resolution,
             bool? audio,
             int? seed,
-            global::Runway.CreateGenerateVideoRequestInputContentModeration? contentModeration)
+            global::Runway.CreateGenerateVideoRequestInputContentModeration? contentModeration,
+            bool? hdr)
         {
             this.PromptText = promptText;
             this.NegativePrompt = negativePrompt;
@@ -156,6 +166,7 @@ namespace Runway
             this.Audio = audio;
             this.Seed = seed;
             this.ContentModeration = contentModeration;
+            this.Hdr = hdr;
         }
 
         /// <summary>

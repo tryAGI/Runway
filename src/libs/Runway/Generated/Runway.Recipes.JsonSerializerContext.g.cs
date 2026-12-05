@@ -71,42 +71,49 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesAdLocalizationResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode), TypeInfoPropertyName = "CreateRecipesAdLocalizationResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesMarketingStockImageResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode), TypeInfoPropertyName = "CreateRecipesMarketingStockImageResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesProductAdResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponseReasonCode), TypeInfoPropertyName = "CreateRecipesProductAdResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesProductCampaignImageResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode), TypeInfoPropertyName = "CreateRecipesProductCampaignImageResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesProductSwapResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode), TypeInfoPropertyName = "CreateRecipesProductSwapResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesMultiShotVideoResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode), TypeInfoPropertyName = "CreateRecipesMultiShotVideoResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesProductUgcResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode), TypeInfoPropertyName = "CreateRecipesProductUgcResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
@@ -131,6 +138,13 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcRequestVersion?), TypeInfoPropertyName = "NullableCreateRecipesProductUgcRequestVersion2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcRequestRatio?), TypeInfoPropertyName = "NullableCreateRecipesProductUgcRequestRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string, double?>?), TypeInfoPropertyName = "NullableAnyOfStringDouble2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesAdLocalizationResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesMarketingStockImageResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesProductAdResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesProductCampaignImageResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesProductSwapResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesMultiShotVideoResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesProductUgcResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesProductAdRequestProductImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesProductAdRequestStyleImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesProductSwapRequestNewProductImage>))]
@@ -200,20 +214,23 @@ namespace Runway
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<object, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<object, string>());
@@ -232,8 +249,14 @@ namespace Runway
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
@@ -329,7 +352,35 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateRecipesProductUgcRequestRatio)
 
-                    || typeToConvert == typeof(global::Runway.CreateRecipesProductUgcRequestRatio?);
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductUgcRequestRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductAdResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductAdResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -504,6 +555,76 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateRecipesProductUgcRequestRatio?))
                 {
                     return new global::Runway.JsonConverters.CreateRecipesProductUgcRequestRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesAdLocalizationResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesAdLocalizationResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesMarketingStockImageResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesMarketingStockImageResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductAdResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductAdResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductAdResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductAdResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductCampaignImageResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductCampaignImageResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductSwapResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductSwapResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesMultiShotVideoResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesMultiShotVideoResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductUgcResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductUgcResponseReasonCodeNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }

@@ -37,11 +37,23 @@ namespace Runway
         public required global::System.Collections.Generic.IList<string> Output { get; set; }
 
         /// <summary>
+        /// Layer details for successful layer decomposition tasks. Each URI matches the output URL at the same index.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("layers")]
+        public global::System.Collections.Generic.IList<global::Runway.GetTasksResponseVariant6Layer>? Layers { get; set; }
+
+        /// <summary>
         /// Final cost in credits for a terminal task. Fully refunded tasks report 0; tasks that later returned unused prepaid credits report what remains charged.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("cost")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required global::Runway.GetTasksResponseVariant6Cost Cost { get; set; }
+
+        /// <summary>
+        /// The ads an ad generation task made. Each URI matches the output URL at the same index.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("ads")]
+        public global::System.Collections.Generic.IList<global::Runway.GetTasksResponseVariant6Ad>? Ads { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -64,6 +76,12 @@ namespace Runway
         /// <param name="cost">
         /// Final cost in credits for a terminal task. Fully refunded tasks report 0; tasks that later returned unused prepaid credits report what remains charged.
         /// </param>
+        /// <param name="layers">
+        /// Layer details for successful layer decomposition tasks. Each URI matches the output URL at the same index.
+        /// </param>
+        /// <param name="ads">
+        /// The ads an ad generation task made. Each URI matches the output URL at the same index.
+        /// </param>
         /// <param name="status"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -73,13 +91,17 @@ namespace Runway
             global::System.DateTime createdAt,
             global::System.Collections.Generic.IList<string> output,
             global::Runway.GetTasksResponseVariant6Cost cost,
+            global::System.Collections.Generic.IList<global::Runway.GetTasksResponseVariant6Layer>? layers,
+            global::System.Collections.Generic.IList<global::Runway.GetTasksResponseVariant6Ad>? ads,
             string status = "SUCCEEDED")
         {
             this.Id = id;
             this.CreatedAt = createdAt;
             this.Status = status;
             this.Output = output ?? throw new global::System.ArgumentNullException(nameof(output));
+            this.Layers = layers;
             this.Cost = cost ?? throw new global::System.ArgumentNullException(nameof(cost));
+            this.Ads = ads;
         }
 
         /// <summary>
