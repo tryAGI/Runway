@@ -13,6 +13,7 @@ internal static partial class ModelRouterApiGroupCommand
         var command = new Command(@"model-router", @"Model Router endpoint commands.");
                          command.Subcommands.Add(ModelRouterCreateGenerateAudioCommandApiCommand.Create());
                          command.Subcommands.Add(ModelRouterCreateGenerateImageCommandApiCommand.Create());
+                         command.Subcommands.Add(ModelRouterCreateGenerateMeshCommandApiCommand.Create());
                          command.Subcommands.Add(ModelRouterCreateGenerateVideoCommandApiCommand.Create());
                          command.Subcommands.Add(ModelRouterCreateRoutersCommandApiCommand.Create());
                          command.Subcommands.Add(ModelRouterDeleteRoutersByIdCommandApiCommand.Create());

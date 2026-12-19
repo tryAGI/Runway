@@ -15,6 +15,10 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
+        Auto4k,
+        /// <summary>
+        ///
+        /// </summary>
         Auto720p,
     }
 
@@ -31,6 +35,7 @@ namespace Runway
             return value switch
             {
                 CreateImageToVideoRequestKling4Ratio.Auto1080p => "auto_1080p",
+                CreateImageToVideoRequestKling4Ratio.Auto4k => "auto_4k",
                 CreateImageToVideoRequestKling4Ratio.Auto720p => "auto_720p",
                 _ => throw new global::System.ArgumentOutOfRangeException(nameof(value), value, null),
             };
@@ -43,6 +48,7 @@ namespace Runway
             return value switch
             {
                 "auto_1080p" => CreateImageToVideoRequestKling4Ratio.Auto1080p,
+                "auto_4k" => CreateImageToVideoRequestKling4Ratio.Auto4k,
                 "auto_720p" => CreateImageToVideoRequestKling4Ratio.Auto720p,
                 _ => null,
             };

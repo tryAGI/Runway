@@ -34,6 +34,13 @@ namespace Runway
         public string? DocUrl { get; set; }
 
         /// <summary>
+        /// The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("reasonCode")]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Runway.JsonConverters.CreateRecipesMultiShotVideoResponseReasonCodeJsonConverter))]
+        public global::Runway.CreateRecipesMultiShotVideoResponseReasonCode? ReasonCode { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -54,6 +61,9 @@ namespace Runway
         /// <param name="docUrl">
         /// A link to the public API documentation.
         /// </param>
+        /// <param name="reasonCode">
+        /// The model catalog reason code for the rejection when one applies, e.g. sunset when the requested model has reached its sunset date.
+        /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
@@ -61,12 +71,14 @@ namespace Runway
             string error,
             global::System.Collections.Generic.IList<global::Runway.CreateRecipesMultiShotVideoResponseIssue>? issues,
             string? reason,
-            string? docUrl)
+            string? docUrl,
+            global::Runway.CreateRecipesMultiShotVideoResponseReasonCode? reasonCode)
         {
             this.Error = error ?? throw new global::System.ArgumentNullException(nameof(error));
             this.Issues = issues;
             this.Reason = reason;
             this.DocUrl = docUrl;
+            this.ReasonCode = reasonCode;
         }
 
         /// <summary>
