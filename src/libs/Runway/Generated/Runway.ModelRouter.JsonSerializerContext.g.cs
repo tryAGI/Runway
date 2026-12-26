@@ -53,7 +53,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInput))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputType), TypeInfoPropertyName = "CreateGenerateAudioRequestInputType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice4), TypeInfoPropertyName = "Voice42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice3), TypeInfoPropertyName = "Voice32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceAudioPresetVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceAudioPresetVoicePresetId), TypeInfoPropertyName = "CreateGenerateAudioRequestInputVoiceAudioPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceAudioReferenceVoice))]
@@ -76,6 +76,21 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchRoutersRequestSettingsMaxCreditsPerGeneration))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchRoutersRequestSettingsOptimizeFor), TypeInfoPropertyName = "PatchRoutersRequestSettingsOptimizeFor2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchRoutersRequestSettingsFallback))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateMeshRequestInputFromText, global::Runway.CreateGenerateMeshRequestInputFromReferenceImages>), TypeInfoPropertyName = "AnyOfCreateGenerateMeshRequestInputFromTextCreateGenerateMeshRequestInputFromReferenceImages2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromText))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromTextGeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromTextTextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromTextTextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromTextOrientation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImages))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesOrientation2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRouting))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettings))]
@@ -175,6 +190,23 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemPipelineItemDiscriminatorType), TypeInfoPropertyName = "GetRoutersRequestsResponseDataItemPipelineItemDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem), TypeInfoPropertyName = "GetRoutersRequestsResponseDataItemEmptiedByItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRouting))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettings))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor), TypeInfoPropertyName = "CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedInput))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingEstimatedCost))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingCapacityFallback))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateMeshResponseVariant1, global::Runway.CreateGenerateMeshResponseVariant2>), TypeInfoPropertyName = "AnyOfCreateGenerateMeshResponseVariant1CreateGenerateMeshResponseVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateGenerateMeshResponseVariant1PipelineItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter), TypeInfoPropertyName = "CreateGenerateMeshResponseVariant1PipelineItemFilter2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem), TypeInfoPropertyName = "CreateGenerateMeshResponseVariant1EmptiedByItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponse5))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(bool?))]
@@ -189,7 +221,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateImageRequestInputResolution?), TypeInfoPropertyName = "NullableCreateGenerateImageRequestInputResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateImageRequestInputContentModerationPublicFigureThreshold?), TypeInfoPropertyName = "NullableCreateGenerateImageRequestInputContentModerationPublicFigureThreshold2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputType?), TypeInfoPropertyName = "NullableCreateGenerateAudioRequestInputType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice4?), TypeInfoPropertyName = "NullableVoice42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice3?), TypeInfoPropertyName = "NullableVoice32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceAudioPresetVoicePresetId?), TypeInfoPropertyName = "NullableCreateGenerateAudioRequestInputVoiceAudioPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateGenerateAudioRequestInputVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
@@ -197,6 +229,16 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRoutersRequestSettingsOptimizeFor?), TypeInfoPropertyName = "NullableCreateRoutersRequestSettingsOptimizeFor2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchRoutersRequestSettingsModelsMode?), TypeInfoPropertyName = "NullablePatchRoutersRequestSettingsModelsMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchRoutersRequestSettingsOptimizeFor?), TypeInfoPropertyName = "NullablePatchRoutersRequestSettingsOptimizeFor2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateMeshRequestInputFromText, global::Runway.CreateGenerateMeshRequestInputFromReferenceImages>?), TypeInfoPropertyName = "NullableAnyOfCreateGenerateMeshRequestInputFromTextCreateGenerateMeshRequestInputFromReferenceImages2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromTextGeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromTextTextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromTextTextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromTextOrientation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesTextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesOrientation2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor?), TypeInfoPropertyName = "NullableCreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateVideoResponseVariant1, global::Runway.CreateGenerateVideoResponseVariant2>?), TypeInfoPropertyName = "NullableAnyOfCreateGenerateVideoResponseVariant1CreateGenerateVideoResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseVariant1PipelineItemFilter?), TypeInfoPropertyName = "NullableCreateGenerateVideoResponseVariant1PipelineItemFilter2")]
@@ -226,6 +268,10 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemPipelineItemVariant3Outcome?), TypeInfoPropertyName = "NullableGetRoutersRequestsResponseDataItemPipelineItemVariant3Outcome2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemPipelineItemDiscriminatorType?), TypeInfoPropertyName = "NullableGetRoutersRequestsResponseDataItemPipelineItemDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem?), TypeInfoPropertyName = "NullableGetRoutersRequestsResponseDataItemEmptiedByItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor?), TypeInfoPropertyName = "NullableCreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateMeshResponseVariant1, global::Runway.CreateGenerateMeshResponseVariant2>?), TypeInfoPropertyName = "NullableAnyOfCreateGenerateMeshResponseVariant1CreateGenerateMeshResponseVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter?), TypeInfoPropertyName = "NullableCreateGenerateMeshResponseVariant1PipelineItemFilter2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem?), TypeInfoPropertyName = "NullableCreateGenerateMeshResponseVariant1EmptiedByItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateVideoRequestInputReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateVideoRequestInputReferenceVideo>))]
@@ -233,6 +279,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.AnyOf<global::Runway.CreateGenerateVideoRequestInputKeyframeVariant1, global::Runway.CreateGenerateVideoRequestInputKeyframeVariant2>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateImageRequestInputReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateAudioRequestInputReferenceAudio>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateVideoResponseVariant1PipelineItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateVideoResponseVariant1EmptiedByItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateImageResponseVariant1PipelineItem>))]
@@ -243,6 +290,8 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetRoutersRequestsResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.PipelineItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateMeshResponseVariant1PipelineItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem>))]
     internal sealed partial class ModelRouterSourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -290,7 +339,7 @@ namespace Runway
         [global::System.ComponentModel.EditorBrowsable(global::System.ComponentModel.EditorBrowsableState.Never)]
         public static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
-            options.Converters.Add(new global::Runway.JsonConverters.Voice4JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice3JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.PipelineItemJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
@@ -301,25 +350,31 @@ namespace Runway
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateGenerateVideoRequestInputKeyframeVariant1, global::Runway.CreateGenerateVideoRequestInputKeyframeVariant2>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateGenerateMeshRequestInputFromText, global::Runway.CreateGenerateMeshRequestInputFromReferenceImages>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<object, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<object, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<object, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
@@ -339,12 +394,18 @@ namespace Runway
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateGenerateAudioResponseVariant1, global::Runway.CreateGenerateAudioResponseVariant2>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateGenerateMeshResponseVariant1, global::Runway.CreateGenerateMeshResponseVariant2>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
@@ -427,6 +488,42 @@ namespace Runway
                     || typeToConvert == typeof(global::Runway.PatchRoutersRequestSettingsOptimizeFor)
 
                     || typeToConvert == typeof(global::Runway.PatchRoutersRequestSettingsOptimizeFor?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation?)
 
                     || typeToConvert == typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor)
 
@@ -526,7 +623,19 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem)
 
-                    || typeToConvert == typeof(global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem?);
+                    || typeToConvert == typeof(global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -681,6 +790,96 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.PatchRoutersRequestSettingsOptimizeFor?))
                 {
                     return new global::Runway.JsonConverters.PatchRoutersRequestSettingsOptimizeForNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextGeometryQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextGeometryQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextTextureQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextTextureQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextTextureAlignmentJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextTextureAlignmentNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextOrientationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextOrientationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesTextureQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesTextureQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignmentJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignmentNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesOrientationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesOrientationNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor))
@@ -931,6 +1130,36 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem?))
                 {
                     return new global::Runway.JsonConverters.GetRoutersRequestsResponseDataItemEmptiedByItemNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeForJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeForNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseVariant1PipelineItemFilterJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseVariant1PipelineItemFilterNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseVariant1EmptiedByItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseVariant1EmptiedByItemNullableJsonConverter();
                 }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
