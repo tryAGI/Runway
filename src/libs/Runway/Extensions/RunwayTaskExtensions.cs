@@ -1,3 +1,4 @@
+using System.Buffers;
 using System.Globalization;
 
 namespace Runway;
@@ -9,6 +10,15 @@ namespace Runway;
 /// <param name="Data">The downloaded output bytes.</param>
 /// <param name="ContentType">The response media type, when provided by the output host.</param>
 public sealed record RunwayDownloadedOutput(Uri Url, ReadOnlyMemory<byte> Data, string? ContentType);
+
+/// <summary>
+/// Metadata for an output streamed into a caller-provided destination,
+/// without materializing the payload as an SDK-owned array.
+/// </summary>
+/// <param name="Url">The provider-issued output URL.</param>
+/// <param name="BytesWritten">The number of bytes written to the destination.</param>
+/// <param name="ContentType">The response media type, when provided by the output host.</param>
+public sealed record RunwayDownloadedOutputInfo(Uri Url, long BytesWritten, string? ContentType);
 
 /// <summary>
 /// Helpers for polling Runway tasks and downloading completed task outputs.
@@ -130,20 +140,7 @@ public static class RunwayTaskExtensions
         HttpClient? httpClient = null,
         CancellationToken cancellationToken = default)
     {
-        var succeeded = task.Succeeded ?? throw CreateTerminalTaskException(task);
-        var outputUrls = succeeded.Output;
-        if ((uint)outputIndex >= (uint)outputUrls.Count)
-        {
-            throw new ArgumentOutOfRangeException(
-                nameof(outputIndex),
-                outputIndex,
-                $"Runway task {succeeded.Id} returned {outputUrls.Count} output URL(s).");
-        }
-
-        var outputUrl = outputUrls[outputIndex];
-        var outputUri = Uri.TryCreate(outputUrl, UriKind.Absolute, out var parsedOutputUri)
-            ? parsedOutputUri
-            : throw new InvalidOperationException($"Runway task output URL is invalid: {outputUrl}");
+        var outputUri = ResolveTaskOutputUri(task, outputIndex);
 
         HttpClient? ownedHttpClient = null;
         var effectiveHttpClient = httpClient ?? (ownedHttpClient = new HttpClient());
@@ -165,6 +162,225 @@ public static class RunwayTaskExtensions
         {
             ownedHttpClient?.Dispose();
         }
+    }
+
+    /// <summary>
+    /// Streams one output from a succeeded Runway task into a caller-provided
+    /// <see cref="IBufferWriter{T}"/> (for example a writer over rented/leased memory),
+    /// chunk by chunk, without materializing the whole payload as an SDK-owned array.
+    /// </summary>
+    /// <param name="task">The succeeded task.</param>
+    /// <param name="destination">The destination the output bytes are written to. Ownership stays with the caller.</param>
+    /// <param name="outputIndex">The index of the output URL to download.</param>
+    /// <param name="httpClient">An optional HTTP client; a temporary one is created when omitted.</param>
+    /// <param name="cancellationToken">A token to cancel the download.</param>
+    /// <returns>Metadata about the downloaded output; the bytes live only in <paramref name="destination"/>.</returns>
+    public static Task<RunwayDownloadedOutputInfo> DownloadOutputAsync(
+        this GetTasksResponse task,
+        IBufferWriter<byte> destination,
+        int outputIndex = 0,
+        HttpClient? httpClient = null,
+        CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(destination);
+
+        return DownloadOutputAsync(
+            ResolveTaskOutputUri(task, outputIndex),
+            destination,
+            httpClient,
+            cancellationToken);
+    }
+
+    /// <summary>
+    /// Streams one output from a succeeded Runway task into a caller-provided
+    /// <see cref="Stream"/>, chunk by chunk, without materializing the whole
+    /// payload as an SDK-owned array. The stream is neither flushed nor disposed.
+    /// </summary>
+    /// <param name="task">The succeeded task.</param>
+    /// <param name="destination">The writable destination stream. Ownership stays with the caller.</param>
+    /// <param name="outputIndex">The index of the output URL to download.</param>
+    /// <param name="httpClient">An optional HTTP client; a temporary one is created when omitted.</param>
+    /// <param name="cancellationToken">A token to cancel the download.</param>
+    /// <returns>Metadata about the downloaded output; the bytes live only in <paramref name="destination"/>.</returns>
+    public static Task<RunwayDownloadedOutputInfo> DownloadOutputAsync(
+        this GetTasksResponse task,
+        Stream destination,
+        int outputIndex = 0,
+        HttpClient? httpClient = null,
+        CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(destination);
+
+        return DownloadOutputAsync(
+            ResolveTaskOutputUri(task, outputIndex),
+            destination,
+            httpClient,
+            cancellationToken);
+    }
+
+    /// <summary>
+    /// Streams the output at <paramref name="outputUri"/> into a caller-provided
+    /// <see cref="IBufferWriter{T}"/> (for example a writer over rented/leased memory),
+    /// chunk by chunk, without materializing the whole payload as an SDK-owned array.
+    /// The response is read with <see cref="HttpCompletionOption.ResponseHeadersRead"/>.
+    /// </summary>
+    /// <param name="outputUri">The absolute output URL issued by the provider.</param>
+    /// <param name="destination">The destination the output bytes are written to. Ownership stays with the caller.</param>
+    /// <param name="httpClient">An optional HTTP client; a temporary one is created when omitted.</param>
+    /// <param name="cancellationToken">A token to cancel the download.</param>
+    /// <returns>Metadata about the downloaded output; the bytes live only in <paramref name="destination"/>.</returns>
+    public static async Task<RunwayDownloadedOutputInfo> DownloadOutputAsync(
+        Uri outputUri,
+        IBufferWriter<byte> destination,
+        HttpClient? httpClient = null,
+        CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(outputUri);
+        ArgumentNullException.ThrowIfNull(destination);
+        if (!outputUri.IsAbsoluteUri)
+        {
+            throw new ArgumentException("The output URI must be absolute.", nameof(outputUri));
+        }
+
+        HttpClient? ownedHttpClient = null;
+        var effectiveHttpClient = httpClient ?? (ownedHttpClient = new HttpClient());
+
+        try
+        {
+            using var response = await effectiveHttpClient.GetAsync(
+                outputUri,
+                HttpCompletionOption.ResponseHeadersRead,
+                cancellationToken).ConfigureAwait(false);
+            response.EnsureSuccessStatusCode();
+
+            using var inputStream = await response.Content.ReadAsStreamAsync(cancellationToken).ConfigureAwait(false);
+
+            long bytesWritten = 0;
+            while (true)
+            {
+                var buffer = destination.GetMemory(64 * 1024);
+                if (buffer.IsEmpty)
+                {
+                    throw new InvalidOperationException(
+                        "The destination IBufferWriter<byte> returned an empty buffer.");
+                }
+
+                var read = await inputStream.ReadAsync(buffer, cancellationToken).ConfigureAwait(false);
+                if (read == 0)
+                {
+                    break;
+                }
+
+                destination.Advance(read);
+                bytesWritten += read;
+            }
+
+            return new RunwayDownloadedOutputInfo(
+                outputUri,
+                bytesWritten,
+                response.Content.Headers.ContentType?.MediaType);
+        }
+        finally
+        {
+            ownedHttpClient?.Dispose();
+        }
+    }
+
+    /// <summary>
+    /// Streams the output at <paramref name="outputUri"/> into a caller-provided
+    /// <see cref="Stream"/>, chunk by chunk through a pooled buffer, without
+    /// materializing the whole payload as an SDK-owned array. The response is read
+    /// with <see cref="HttpCompletionOption.ResponseHeadersRead"/>.
+    /// The stream is neither flushed nor disposed.
+    /// </summary>
+    /// <param name="outputUri">The absolute output URL issued by the provider.</param>
+    /// <param name="destination">The writable destination stream. Ownership stays with the caller.</param>
+    /// <param name="httpClient">An optional HTTP client; a temporary one is created when omitted.</param>
+    /// <param name="cancellationToken">A token to cancel the download.</param>
+    /// <returns>Metadata about the downloaded output; the bytes live only in <paramref name="destination"/>.</returns>
+    public static async Task<RunwayDownloadedOutputInfo> DownloadOutputAsync(
+        Uri outputUri,
+        Stream destination,
+        HttpClient? httpClient = null,
+        CancellationToken cancellationToken = default)
+    {
+        ArgumentNullException.ThrowIfNull(outputUri);
+        ArgumentNullException.ThrowIfNull(destination);
+        if (!outputUri.IsAbsoluteUri)
+        {
+            throw new ArgumentException("The output URI must be absolute.", nameof(outputUri));
+        }
+
+        if (!destination.CanWrite)
+        {
+            throw new ArgumentException("The destination stream must be writable.", nameof(destination));
+        }
+
+        HttpClient? ownedHttpClient = null;
+        var effectiveHttpClient = httpClient ?? (ownedHttpClient = new HttpClient());
+
+        try
+        {
+            using var response = await effectiveHttpClient.GetAsync(
+                outputUri,
+                HttpCompletionOption.ResponseHeadersRead,
+                cancellationToken).ConfigureAwait(false);
+            response.EnsureSuccessStatusCode();
+
+            using var inputStream = await response.Content.ReadAsStreamAsync(cancellationToken).ConfigureAwait(false);
+
+            var rented = ArrayPool<byte>.Shared.Rent(80 * 1024);
+            try
+            {
+                long bytesWritten = 0;
+                while (true)
+                {
+                    var read = await inputStream.ReadAsync(
+                        rented.AsMemory(),
+                        cancellationToken).ConfigureAwait(false);
+                    if (read == 0)
+                    {
+                        break;
+                    }
+
+                    await destination.WriteAsync(
+                        rented.AsMemory(0, read),
+                        cancellationToken).ConfigureAwait(false);
+                    bytesWritten += read;
+                }
+
+                return new RunwayDownloadedOutputInfo(
+                    outputUri,
+                    bytesWritten,
+                    response.Content.Headers.ContentType?.MediaType);
+            }
+            finally
+            {
+                ArrayPool<byte>.Shared.Return(rented);
+            }
+        }
+        finally
+        {
+            ownedHttpClient?.Dispose();
+        }
+    }
+
+    private static Uri ResolveTaskOutputUri(GetTasksResponse task, int outputIndex)
+    {
+        var succeeded = task.Succeeded ?? throw CreateTerminalTaskException(task);
+        var outputUrls = succeeded.Output;
+        if ((uint)outputIndex >= (uint)outputUrls.Count)
+        {
+            throw new ArgumentOutOfRangeException(
+                nameof(outputIndex),
+                outputIndex,
+                $"Runway task {succeeded.Id} returned {outputUrls.Count} output URL(s).");
+        }
+
+        var outputUrl = outputUrls[outputIndex];
+        return Uri.TryCreate(outputUrl, UriKind.Absolute, out var parsedOutputUri)
+            ? parsedOutputUri
+            : throw new InvalidOperationException($"Runway task output URL is invalid: {outputUrl}");
     }
 
     /// <summary>
