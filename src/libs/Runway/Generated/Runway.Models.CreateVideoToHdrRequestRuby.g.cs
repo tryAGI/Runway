@@ -9,7 +9,7 @@ namespace Runway
     public sealed partial class CreateVideoToHdrRequestRuby
     {
         /// <summary>
-        /// The SDR input video to upconvert. Must be 30 seconds or shorter.<br/>
+        /// The SDR input video to upconvert. Must be 30 seconds or shorter, and at most 8000px on each side and at most 16,777,216 pixels per frame (e.g. 4096x4096).<br/>
         /// Example: https://example.com/video.mp4
         /// </summary>
         /// <example>https://example.com/video.mp4</example>
@@ -48,7 +48,7 @@ namespace Runway
         /// Initializes a new instance of the <see cref="CreateVideoToHdrRequestRuby" /> class.
         /// </summary>
         /// <param name="videoUri">
-        /// The SDR input video to upconvert. Must be 30 seconds or shorter.<br/>
+        /// The SDR input video to upconvert. Must be 30 seconds or shorter, and at most 8000px on each side and at most 16,777,216 pixels per frame (e.g. 4096x4096).<br/>
         /// Example: https://example.com/video.mp4
         /// </param>
         /// <param name="outputFormat">

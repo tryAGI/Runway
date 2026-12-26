@@ -5,22 +5,23 @@
 namespace Runway
 {
     /// <summary>
-    /// The voice configured for this avatar.
+    /// The voice configuration for the avatar.<br/>
+    /// Example: {"type":"runway-live-preset","presetId":"adrian"}
     /// </summary>
     public readonly partial struct Voice8 : global::System.IEquatable<Voice8>
     {
         /// <summary>
         ///
         /// </summary>
-        public global::Runway.CreateAvatarsResponseAvatarProcessingVoiceDiscriminatorType? Type { get; }
+        public global::Runway.PatchAvatarsRequestVoiceDiscriminatorType? Type { get; }
 
         /// <summary>
         /// A preset voice from the Runway API.
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse? RunwayLivePreset { get; init; }
+        public global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice? RunwayLivePreset { get; init; }
 #else
-        public global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse? RunwayLivePreset { get; }
+        public global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice? RunwayLivePreset { get; }
 #endif
 
         /// <summary>
@@ -38,7 +39,7 @@ namespace Runway
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse? value)
+            out global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice? value)
         {
             value = RunwayLivePreset;
             return IsRunwayLivePreset;
@@ -47,7 +48,7 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
-        public global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse PickRunwayLivePreset() => RunwayLivePreset is { } value
+        public global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice PickRunwayLivePreset() => RunwayLivePreset is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'RunwayLivePreset' but the value was {ToString()}.");
 
@@ -55,9 +56,9 @@ namespace Runway
         /// A custom voice created via the Voices API.
         /// </summary>
 #if NET6_0_OR_GREATER
-        public global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse? Custom { get; init; }
+        public global::Runway.PatchAvatarsRequestVoiceCustomVoice? Custom { get; init; }
 #else
-        public global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse? Custom { get; }
+        public global::Runway.PatchAvatarsRequestVoiceCustomVoice? Custom { get; }
 #endif
 
         /// <summary>
@@ -75,7 +76,7 @@ namespace Runway
 #if NET6_0_OR_GREATER
             [global::System.Diagnostics.CodeAnalysis.NotNullWhen(true)]
 #endif
-            out global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse? value)
+            out global::Runway.PatchAvatarsRequestVoiceCustomVoice? value)
         {
             value = Custom;
             return IsCustom;
@@ -84,23 +85,23 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
-        public global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse PickCustom() => Custom is { } value
+        public global::Runway.PatchAvatarsRequestVoiceCustomVoice PickCustom() => Custom is { } value
             ? value
             : throw new global::System.InvalidOperationException($"Expected union variant 'Custom' but the value was {ToString()}.");
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator Voice8(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse value) => new Voice8((global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse?)value);
+        public static implicit operator Voice8(global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice value) => new Voice8((global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse?(Voice8 @this) => @this.RunwayLivePreset;
+        public static implicit operator global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice?(Voice8 @this) => @this.RunwayLivePreset;
 
         /// <summary>
         ///
         /// </summary>
-        public Voice8(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse? value)
+        public Voice8(global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice? value)
         {
             RunwayLivePreset = value;
         }
@@ -108,22 +109,22 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
-        public static Voice8 FromRunwayLivePreset(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse? value) => new Voice8(value);
+        public static Voice8 FromRunwayLivePreset(global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice? value) => new Voice8(value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator Voice8(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse value) => new Voice8((global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse?)value);
+        public static implicit operator Voice8(global::Runway.PatchAvatarsRequestVoiceCustomVoice value) => new Voice8((global::Runway.PatchAvatarsRequestVoiceCustomVoice?)value);
 
         /// <summary>
         ///
         /// </summary>
-        public static implicit operator global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse?(Voice8 @this) => @this.Custom;
+        public static implicit operator global::Runway.PatchAvatarsRequestVoiceCustomVoice?(Voice8 @this) => @this.Custom;
 
         /// <summary>
         ///
         /// </summary>
-        public Voice8(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse? value)
+        public Voice8(global::Runway.PatchAvatarsRequestVoiceCustomVoice? value)
         {
             Custom = value;
         }
@@ -131,15 +132,15 @@ namespace Runway
         /// <summary>
         ///
         /// </summary>
-        public static Voice8 FromCustom(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse? value) => new Voice8(value);
+        public static Voice8 FromCustom(global::Runway.PatchAvatarsRequestVoiceCustomVoice? value) => new Voice8(value);
 
         /// <summary>
         ///
         /// </summary>
         public Voice8(
-            global::Runway.CreateAvatarsResponseAvatarProcessingVoiceDiscriminatorType? type,
-            global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse? runwayLivePreset,
-            global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse? custom
+            global::Runway.PatchAvatarsRequestVoiceDiscriminatorType? type,
+            global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice? runwayLivePreset,
+            global::Runway.PatchAvatarsRequestVoiceCustomVoice? custom
             )
         {
             Type = type;
@@ -176,8 +177,8 @@ namespace Runway
         ///
         /// </summary>
         public TResult? Match<TResult>(
-            global::System.Func<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse, TResult>? runwayLivePreset = null,
-            global::System.Func<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse, TResult>? custom = null,
+            global::System.Func<global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice, TResult>? runwayLivePreset = null,
+            global::System.Func<global::Runway.PatchAvatarsRequestVoiceCustomVoice, TResult>? custom = null,
             bool validate = true)
         {
             if (validate)
@@ -201,9 +202,9 @@ namespace Runway
         ///
         /// </summary>
         public void Match(
-            global::System.Action<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse>? runwayLivePreset = null,
+            global::System.Action<global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice>? runwayLivePreset = null,
 
-            global::System.Action<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse>? custom = null,
+            global::System.Action<global::Runway.PatchAvatarsRequestVoiceCustomVoice>? custom = null,
             bool validate = true)
         {
             if (validate)
@@ -225,8 +226,8 @@ namespace Runway
         ///
         /// </summary>
         public void Switch(
-            global::System.Action<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse>? runwayLivePreset = null,
-            global::System.Action<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse>? custom = null,
+            global::System.Action<global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice>? runwayLivePreset = null,
+            global::System.Action<global::Runway.PatchAvatarsRequestVoiceCustomVoice>? custom = null,
             bool validate = true)
         {
             if (validate)
@@ -252,9 +253,9 @@ namespace Runway
             var fields = new object?[]
             {
                 RunwayLivePreset,
-                typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse),
+                typeof(global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice),
                 Custom,
-                typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse),
+                typeof(global::Runway.PatchAvatarsRequestVoiceCustomVoice),
             };
             const int offset = unchecked((int)2166136261);
             const int prime = 16777619;
@@ -271,8 +272,8 @@ namespace Runway
         public bool Equals(Voice8 other)
         {
             return
-                global::System.Collections.Generic.EqualityComparer<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse?>.Default.Equals(RunwayLivePreset, other.RunwayLivePreset) &&
-                global::System.Collections.Generic.EqualityComparer<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse?>.Default.Equals(Custom, other.Custom)
+                global::System.Collections.Generic.EqualityComparer<global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice?>.Default.Equals(RunwayLivePreset, other.RunwayLivePreset) &&
+                global::System.Collections.Generic.EqualityComparer<global::Runway.PatchAvatarsRequestVoiceCustomVoice?>.Default.Equals(Custom, other.Custom)
                 ;
         }
 
