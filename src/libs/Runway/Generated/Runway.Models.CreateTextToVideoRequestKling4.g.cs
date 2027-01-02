@@ -16,7 +16,7 @@ namespace Runway
         public required string PromptText { get; set; }
 
         /// <summary>
-        /// The target output size. Use a pixel ratio such as `1280:720` or `auto_720p` / `auto_1080p` for adaptive framing.
+        /// The target output size. Use a pixel ratio such as `1280:720` or `auto_720p` / `auto_1080p` / `auto_4k` for adaptive framing.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("ratio")]
         [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Runway.JsonConverters.CreateTextToVideoRequestKling4RatioJsonConverter))]
@@ -48,6 +48,12 @@ namespace Runway
         public string Model { get; set; } = "kling_4";
 
         /// <summary>
+        /// Generate 10-bit HDR output. Requires a 1080p or 4K ratio. Additional charges apply per output second. Defaults to false.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("hdr")]
+        public bool? Hdr { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -60,7 +66,7 @@ namespace Runway
         /// A text prompt describing what should happen in the video.
         /// </param>
         /// <param name="ratio">
-        /// The target output size. Use a pixel ratio such as `1280:720` or `auto_720p` / `auto_1080p` for adaptive framing.
+        /// The target output size. Use a pixel ratio such as `1280:720` or `auto_720p` / `auto_1080p` / `auto_4k` for adaptive framing.
         /// </param>
         /// <param name="duration">
         /// The duration of the output video in seconds.
@@ -70,6 +76,9 @@ namespace Runway
         /// </param>
         /// <param name="referenceVideos">
         /// Up to 5 videos whose style, motion or camera work should guide the output, together at most 30 seconds long.
+        /// </param>
+        /// <param name="hdr">
+        /// Generate 10-bit HDR output. Requires a 1080p or 4K ratio. Additional charges apply per output second. Defaults to false.
         /// </param>
         /// <param name="model"></param>
 #if NET7_0_OR_GREATER
@@ -81,6 +90,7 @@ namespace Runway
             int? duration,
             global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestKling4Reference>? references,
             global::System.Collections.Generic.IList<object>? referenceVideos,
+            bool? hdr,
             string model = "kling_4")
         {
             this.PromptText = promptText ?? throw new global::System.ArgumentNullException(nameof(promptText));
@@ -89,6 +99,7 @@ namespace Runway
             this.References = references;
             this.ReferenceVideos = referenceVideos;
             this.Model = model;
+            this.Hdr = hdr;
         }
 
         /// <summary>

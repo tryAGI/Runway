@@ -27,7 +27,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsRequestImageProcessing), TypeInfoPropertyName = "CreateAvatarsRequestImageProcessing2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(object))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice2), TypeInfoPropertyName = "Voice22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice8), TypeInfoPropertyName = "Voice82")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoicePresetId), TypeInfoPropertyName = "PatchAvatarsRequestVoiceRunwayLivePresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsRequestVoiceCustomVoice))]
@@ -44,7 +44,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Speech), TypeInfoPropertyName = "Speech2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestSpeechAudioInput))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestSpeechTextInput))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice3), TypeInfoPropertyName = "Voice32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice2), TypeInfoPropertyName = "Voice22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestSpeechTextInputVoiceRunwayPresetVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestSpeechTextInputVoiceRunwayPresetVoicePresetId), TypeInfoPropertyName = "CreateAvatarVideosRequestSpeechTextInputVoiceRunwayPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestSpeechTextInputVoiceCustomVoice))]
@@ -107,6 +107,11 @@ namespace Runway
     #pragma warning restore CS0618
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRealtimeSessionsRequestDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRealtimeSessionsRequestDiscriminatorModel), TypeInfoPropertyName = "CreateRealtimeSessionsRequestDiscriminatorModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorRequest), TypeInfoPropertyName = "CreateImageToVectorRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorRequestIdeogramVector))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorRequestIdeogramVectorVectorizationMode), TypeInfoPropertyName = "CreateImageToVectorRequestIdeogramVectorVectorizationMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorRequestDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorRequestDiscriminatorModel), TypeInfoPropertyName = "CreateImageToVectorRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequest), TypeInfoPropertyName = "CreateImageToVideoRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGen45))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGen45PromptImagePromptImage>>), TypeInfoPropertyName = "AnyOfStringIListCreateImageToVideoRequestGen45PromptImagePromptImage2")]
@@ -229,6 +234,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2PromptImagePromptImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2PromptImagePromptImage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2PromptImagePromptImagePosition), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2PromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2Bitrate), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2Bitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<int?, string>), TypeInfoPropertyName = "AnyOfInt32String2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2Ratio), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2ReferenceAudioItem>))]
@@ -238,6 +244,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2FastPromptImagePromptImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2FastPromptImagePromptImage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2FastPromptImagePromptImagePosition), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2FastPromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2FastBitrate), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2FastBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2FastRatio), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2FastRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2FastReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2FastReferenceAudioItem))]
@@ -246,6 +253,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImagePosition), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2MiniPromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniBitrate), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2MiniBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniRatio), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance2MiniRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2MiniReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniReferenceAudioItem))]
@@ -303,16 +311,75 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4Ratio), TypeInfoPropertyName = "CreateImageToVideoRequestKling4Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4Reference))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4Flash))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4FlashRatio), TypeInfoPropertyName = "CreateImageToVideoRequestKling4FlashRatio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4FlashReference>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4FlashReference))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage>>), TypeInfoPropertyName = "AnyOfStringIListCreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImagePosition), TypeInfoPropertyName = "CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImagePosition2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12Ratio), TypeInfoPropertyName = "CreateImageToVideoRequestGeminiOmniFlash12Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4Flash))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4FlashPromptImageVariant2Item>>), TypeInfoPropertyName = "AnyOfStringIListCreateImageToVideoRequestKling4FlashPromptImageVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4FlashPromptImageVariant2Item>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4FlashPromptImageVariant2Item))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4FlashReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4FlashReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3Highspeed))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedResolution), TypeInfoPropertyName = "CreateImageToVideoRequestHailuo3HighspeedResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item>>), TypeInfoPropertyName = "AnyOfStringIListCreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPosition), TypeInfoPropertyName = "CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedRatio), TypeInfoPropertyName = "CreateImageToVideoRequestHailuo3HighspeedRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3HighspeedReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3HighspeedReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3HighspeedReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3Lite))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteResolution), TypeInfoPropertyName = "CreateImageToVideoRequestHailuo3LiteResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2Item>>), TypeInfoPropertyName = "AnyOfStringIListCreateImageToVideoRequestHailuo3LitePromptImageVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2Item>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2Item))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPosition), TypeInfoPropertyName = "CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteRatio), TypeInfoPropertyName = "CreateImageToVideoRequestHailuo3LiteRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3LiteReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3LiteReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3LiteReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25Flash))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImage>>), TypeInfoPropertyName = "AnyOfStringIListCreateImageToVideoRequestSeedance25FlashPromptImagePromptImage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePosition), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashOutputFormat), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance25FlashOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashRatio), TypeInfoPropertyName = "CreateImageToVideoRequestSeedance25FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance25FlashReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywan))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImage>>), TypeInfoPropertyName = "AnyOfStringIListCreateImageToVideoRequestHappywanPromptImagePromptImage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImagePosition), TypeInfoPropertyName = "CreateImageToVideoRequestHappywanPromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanRatio), TypeInfoPropertyName = "CreateImageToVideoRequestHappywanRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPrime))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImage>>), TypeInfoPropertyName = "AnyOfStringIListCreateImageToVideoRequestHappywanPrimePromptImagePromptImage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePosition), TypeInfoPropertyName = "CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPrimeRatio), TypeInfoPropertyName = "CreateImageToVideoRequestHappywanPrimeRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPrimeReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPrimeReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPrimeReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPrimeReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestDiscriminatorModel), TypeInfoPropertyName = "CreateImageToVideoRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequest), TypeInfoPropertyName = "CreateTextToVideoRequest2")]
@@ -376,6 +443,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKlingO3StandardProviderSettingsShotType), TypeInfoPropertyName = "CreateTextToVideoRequestKlingO3StandardProviderSettingsShotType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKlingO3StandardRatio), TypeInfoPropertyName = "CreateTextToVideoRequestKlingO3StandardRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2Bitrate), TypeInfoPropertyName = "CreateTextToVideoRequestSeedance2Bitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2Ratio), TypeInfoPropertyName = "CreateTextToVideoRequestSeedance2Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance2Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2Reference))]
@@ -384,6 +452,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance2ReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2ReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2Fast))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2FastBitrate), TypeInfoPropertyName = "CreateTextToVideoRequestSeedance2FastBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2FastRatio), TypeInfoPropertyName = "CreateTextToVideoRequestSeedance2FastRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance2FastReference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2FastReference))]
@@ -392,6 +461,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance2FastReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2FastReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2Mini))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniBitrate), TypeInfoPropertyName = "CreateTextToVideoRequestSeedance2MiniBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniRatio), TypeInfoPropertyName = "CreateTextToVideoRequestSeedance2MiniRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance2MiniReference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniReference))]
@@ -441,6 +511,16 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance25ReferenceVideo>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25ReferenceVideo))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance25ReferenceAudioItem>))]
+    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25ReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGrokImagine15Lite))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGrokImagine15LiteRatio), TypeInfoPropertyName = "CreateTextToVideoRequestGrokImagine15LiteRatio2")]
@@ -448,16 +528,61 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4Ratio), TypeInfoPropertyName = "CreateTextToVideoRequestKling4Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestKling4Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4Reference))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4Flash))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4FlashRatio), TypeInfoPropertyName = "CreateTextToVideoRequestKling4FlashRatio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestKling4FlashReference>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4FlashReference))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio), TypeInfoPropertyName = "CreateTextToVideoRequestGeminiOmniFlash12Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Reference))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestGeminiOmniFlash12ReferenceVideo>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12ReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4Flash))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestKling4FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4FlashReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestKling4FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4FlashReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4FlashRatio), TypeInfoPropertyName = "CreateTextToVideoRequestKling4FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3Highspeed))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedResolution), TypeInfoPropertyName = "CreateTextToVideoRequestHailuo3HighspeedResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedRatio), TypeInfoPropertyName = "CreateTextToVideoRequestHailuo3HighspeedRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHailuo3HighspeedReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHailuo3HighspeedReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHailuo3HighspeedReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3Lite))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteResolution), TypeInfoPropertyName = "CreateTextToVideoRequestHailuo3LiteResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteRatio), TypeInfoPropertyName = "CreateTextToVideoRequestHailuo3LiteRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHailuo3LiteReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHailuo3LiteReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHailuo3LiteReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25Flash))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashOutputFormat), TypeInfoPropertyName = "CreateTextToVideoRequestSeedance25FlashOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashRatio), TypeInfoPropertyName = "CreateTextToVideoRequestSeedance25FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance25FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance25FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestSeedance25FlashReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywan))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanRatio), TypeInfoPropertyName = "CreateTextToVideoRequestHappywanRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHappywanReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHappywanReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHappywanReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanPrime))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeRatio), TypeInfoPropertyName = "CreateTextToVideoRequestHappywanPrimeRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHappywanPrimeReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHappywanPrimeReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoRequestHappywanPrimeReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestDiscriminatorModel), TypeInfoPropertyName = "CreateTextToVideoRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequest), TypeInfoPropertyName = "CreateVideoToVideoRequest2")]
@@ -510,17 +635,8 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKlingO3StandardReferencesPromptImage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKlingO3StandardReferencesPromptImagePosition), TypeInfoPropertyName = "CreateVideoToVideoRequestKlingO3StandardReferencesPromptImagePosition2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2Bitrate), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance2Bitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2Ratio), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance2Ratio2")]
-    internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance2Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2Reference))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance2ReferenceVideo>))]
@@ -528,6 +644,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance2ReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2ReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2Fast))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastBitrate), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance2FastBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance2FastRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance2FastReference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastReference))]
@@ -536,6 +653,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance2FastReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2Mini))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniBitrate), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance2MiniBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance2MiniRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance2MiniReference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniReference))]
@@ -565,15 +683,64 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4Ratio), TypeInfoPropertyName = "CreateVideoToVideoRequestKling4Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestKling4Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4Reference))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4Flash))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestKling4FlashRatio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestKling4FlashReference>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4FlashReference))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Mode), TypeInfoPropertyName = "CreateVideoToVideoRequestGeminiOmniFlash12Mode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Resolution), TypeInfoPropertyName = "CreateVideoToVideoRequestGeminiOmniFlash12Resolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Ratio), TypeInfoPropertyName = "CreateVideoToVideoRequestGeminiOmniFlash12Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Reference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4Flash))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestKling4FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4FlashReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestKling4FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4FlashReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestKling4FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3Highspeed))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedResolution), TypeInfoPropertyName = "CreateVideoToVideoRequestHailuo3HighspeedResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestHailuo3HighspeedRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3Lite))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteResolution), TypeInfoPropertyName = "CreateVideoToVideoRequestHailuo3LiteResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestHailuo3LiteRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHailuo3LiteReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHailuo3LiteReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHailuo3LiteReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25Flash))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashOutputFormat), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance25FlashOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashMode), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance25FlashMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestSeedance25FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance25FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance25FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestSeedance25FlashReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywan))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanMode), TypeInfoPropertyName = "CreateVideoToVideoRequestHappywanMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestHappywanRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHappywanReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHappywanReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHappywanReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanReferenceAudioItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanPrime))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeMode), TypeInfoPropertyName = "CreateVideoToVideoRequestHappywanPrimeMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeRatio), TypeInfoPropertyName = "CreateVideoToVideoRequestHappywanPrimeRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHappywanPrimeReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeReference))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHappywanPrimeReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeReferenceVideo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestHappywanPrimeReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestDiscriminatorModel), TypeInfoPropertyName = "CreateVideoToVideoRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequest), TypeInfoPropertyName = "CreateTextToImageRequest2")]
@@ -678,24 +845,58 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestRecraftV41FlashOutputFormat), TypeInfoPropertyName = "CreateTextToImageRequestRecraftV41FlashOutputFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestRecraftV41Vector))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestRecraftV41VectorRatio), TypeInfoPropertyName = "CreateTextToImageRequestRecraftV41VectorRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogramVector))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogramVectorQuality), TypeInfoPropertyName = "CreateTextToImageRequestIdeogramVectorQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestIdeogramVectorReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogramVectorReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26Sunburst))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstOutputFormat), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstRatio), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstQuality), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstBackground), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstBackground2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestGptImage26SunburstReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26Flare))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareOutputFormat), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareBackground2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestGptImage26FlareReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayers))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestSeedream5ProLayersReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersResolution), TypeInfoPropertyName = "CreateTextToImageRequestSeedream5ProLayersResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOutputFormat), TypeInfoPropertyName = "CreateTextToImageRequestSeedream5ProLayersOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOptimizePromptMode), TypeInfoPropertyName = "CreateTextToImageRequestSeedream5ProLayersOptimizePromptMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55Ratio), TypeInfoPropertyName = "CreateTextToImageRequestSeedream55Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55OutputFormat), TypeInfoPropertyName = "CreateTextToImageRequestSeedream55OutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55Background), TypeInfoPropertyName = "CreateTextToImageRequestSeedream55Background2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestSeedream55ReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55ReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55Layers))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestSeedream55LayersReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55LayersReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55LayersResolution), TypeInfoPropertyName = "CreateTextToImageRequestSeedream55LayersResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55LayersOutputFormat), TypeInfoPropertyName = "CreateTextToImageRequestSeedream55LayersOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestMinimaxH3Image))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestMinimaxH3ImageRatio), TypeInfoPropertyName = "CreateTextToImageRequestMinimaxH3ImageRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestMinimaxH3ImageReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestMinimaxH3ImageReferenceImage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGemini25Flash))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio), TypeInfoPropertyName = "CreateTextToImageRequestGemini25FlashRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestGemini25FlashReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGemini25FlashReferenceImage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26Flare))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareRatio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareQuality2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareBackground2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestGptImage26FlareReferenceImage>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReferenceImage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26FlareReasoningEffort2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26Sunburst))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstRatio), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstRatio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstQuality), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstQuality2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstBackground), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstBackground2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestGptImage26SunburstReferenceImage>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReferenceImage))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort), TypeInfoPropertyName = "CreateTextToImageRequestGptImage26SunburstReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46Quality), TypeInfoPropertyName = "CreateTextToImageRequestIdeogram46Quality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46MagicPrompt), TypeInfoPropertyName = "CreateTextToImageRequestIdeogram46MagicPrompt2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46Background), TypeInfoPropertyName = "CreateTextToImageRequestIdeogram46Background2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46Ratio), TypeInfoPropertyName = "CreateTextToImageRequestIdeogram46Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageRequestIdeogram46ReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46ReferenceImage))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestDiscriminatorModel), TypeInfoPropertyName = "CreateTextToImageRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleRequest), TypeInfoPropertyName = "CreateImageUpscaleRequest2")]
@@ -763,23 +964,46 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestSeedAudioVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestSeedAudioOutputFormat), TypeInfoPropertyName = "CreateTextToSpeechRequestSeedAudioOutputFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice4), TypeInfoPropertyName = "Voice42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4VoiceRunwayPresetVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4VoiceRunwayPresetVoicePresetId), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenV4VoiceRunwayPresetVoicePresetId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4VoiceCustomTextToSpeechVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4VoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4VoiceDiscriminatorType), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenV4VoiceDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestGemini38FlashTts))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToSpeechRequestGemini38FlashTtsTurn>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestGemini38FlashTtsTurn))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestGemini38FlashLiteTts))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToSpeechRequestGemini38FlashLiteTtsTurn>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestGemini38FlashLiteTtsTurn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenMultilingualV2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice5), TypeInfoPropertyName = "Voice52")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenMultilingualV2VoiceRunwayPresetVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenMultilingualV2VoiceRunwayPresetVoicePresetId), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenMultilingualV2VoiceRunwayPresetVoicePresetId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenMultilingualV2VoiceCustomTextToSpeechVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenMultilingualV2VoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenMultilingualV2VoiceDiscriminatorType), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenMultilingualV2VoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice6), TypeInfoPropertyName = "Voice62")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3VoiceRunwayPresetVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3VoiceRunwayPresetVoicePresetId), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenV3VoiceRunwayPresetVoicePresetId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3VoiceCustomTextToSpeechVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3VoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3VoiceDiscriminatorType), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenV3VoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3ApplyTextNormalization), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenV3ApplyTextNormalization2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4Turbo))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice7), TypeInfoPropertyName = "Voice72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoice))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetId), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceCustomTextToSpeechVoice))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorType), TypeInfoPropertyName = "CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestDiscriminatorModel), TypeInfoPropertyName = "CreateTextToSpeechRequestDiscriminatorModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicRequest), TypeInfoPropertyName = "CreateTextToMusicRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicRequestElevenMusicV25))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicRequestDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicRequestDiscriminatorModel), TypeInfoPropertyName = "CreateTextToMusicRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingRequest), TypeInfoPropertyName = "CreateVoiceDubbingRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingRequestElevenVoiceDubbing))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingRequestElevenVoiceDubbingTargetLang), TypeInfoPropertyName = "CreateVoiceDubbingRequestElevenVoiceDubbingTargetLang2")]
@@ -797,6 +1021,16 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateGenerateVideoRequestInputReferenceVideo>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoRequestInputReferenceVideo))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoRequestInputReferenceVideoRole), TypeInfoPropertyName = "CreateGenerateVideoRequestInputReferenceVideoRole2")]
+    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateGenerateVideoRequestInputReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoRequestInputReferenceAudioItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.AnyOf<global::Runway.CreateGenerateVideoRequestInputKeyframeVariant1, global::Runway.CreateGenerateVideoRequestInputKeyframeVariant2>>))]
@@ -820,7 +1054,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInput))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputType), TypeInfoPropertyName = "CreateGenerateAudioRequestInputType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice4), TypeInfoPropertyName = "Voice42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice3), TypeInfoPropertyName = "Voice32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceAudioPresetVoice))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceAudioPresetVoicePresetId), TypeInfoPropertyName = "CreateGenerateAudioRequestInputVoiceAudioPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceAudioReferenceVoice))]
@@ -909,28 +1143,78 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateWorkflowsRequestNodeOutputsWorkflowNodeOutputAudio))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateWorkflowsRequestNodeOutputsDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateWorkflowsRequestNodeOutputsDiscriminatorType), TypeInfoPropertyName = "CreateWorkflowsRequestNodeOutputsDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequest), TypeInfoPropertyName = "CreateTextToMeshRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestTripo3dH31))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestTripo3dH31TextureQuality), TypeInfoPropertyName = "CreateTextToMeshRequestTripo3dH31TextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestTripo3dH31GeometryQuality), TypeInfoPropertyName = "CreateTextToMeshRequestTripo3dH31GeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestHunyuan3d31Pro))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestHunyuan3d31ProGenerateType), TypeInfoPropertyName = "CreateTextToMeshRequestHunyuan3d31ProGenerateType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestDiscriminatorModel), TypeInfoPropertyName = "CreateTextToMeshRequestDiscriminatorModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequest), TypeInfoPropertyName = "CreateImageToMeshRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureQuality), TypeInfoPropertyName = "CreateImageToMeshRequestTripo3dH31TextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31GeometryQuality), TypeInfoPropertyName = "CreateImageToMeshRequestTripo3dH31GeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImageType), TypeInfoPropertyName = "CreateImageToMeshRequestTripo3dH31ReferenceImageType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureAlignment), TypeInfoPropertyName = "CreateImageToMeshRequestTripo3dH31TextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31Orientation), TypeInfoPropertyName = "CreateImageToMeshRequestTripo3dH31Orientation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31Pro))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProGenerateType), TypeInfoPropertyName = "CreateImageToMeshRequestHunyuan3d31ProGenerateType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImageType), TypeInfoPropertyName = "CreateImageToMeshRequestHunyuan3d31ProReferenceImageType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTrellis2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestDiscriminatorModel), TypeInfoPropertyName = "CreateImageToMeshRequestDiscriminatorModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateMeshRequestInputFromText, global::Runway.CreateGenerateMeshRequestInputFromReferenceImages>), TypeInfoPropertyName = "AnyOfCreateGenerateMeshRequestInputFromTextCreateGenerateMeshRequestInputFromReferenceImages2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromText))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromTextGeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromTextTextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromTextTextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromTextOrientation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImages))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImage))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation), TypeInfoPropertyName = "CreateGenerateMeshRequestInputFromReferenceImagesOrientation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioRequest), TypeInfoPropertyName = "CreateAudioToAudioRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioRequestSeedAudio15))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioRequestSeedAudio15OutputFormat), TypeInfoPropertyName = "CreateAudioToAudioRequestSeedAudio15OutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioRequestDiscriminator))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioRequestDiscriminatorModel), TypeInfoPropertyName = "CreateAudioToAudioRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetDocumentsSort), TypeInfoPropertyName = "GetDocumentsSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetDocumentsOrder), TypeInfoPropertyName = "GetDocumentsOrder2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogIncludeSchema), TypeInfoPropertyName = "GetModelCatalogIncludeSchema2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogIncludePrice), TypeInfoPropertyName = "GetModelCatalogIncludePrice2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.DataItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.DataItem), TypeInfoPropertyName = "DataItem2_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.DataItem2>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.DataItem2), TypeInfoPropertyName = "DataItem22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessing))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice5), TypeInfoPropertyName = "Voice52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice9), TypeInfoPropertyName = "Voice92")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfGetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceDiscriminatorType), TypeInfoPropertyName = "GetAvatarsResponseDataItemAvatarProcessingVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarReady))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice6), TypeInfoPropertyName = "Voice62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice10), TypeInfoPropertyName = "Voice102")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfGetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "GetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceDiscriminatorType), TypeInfoPropertyName = "GetAvatarsResponseDataItemAvatarReadyVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarFailed))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice7), TypeInfoPropertyName = "Voice72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice11), TypeInfoPropertyName = "Voice112")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfGetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "GetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceDiscriminator))]
@@ -939,22 +1223,25 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemDiscriminatorStatus), TypeInfoPropertyName = "GetAvatarsResponseDataItemDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponse), TypeInfoPropertyName = "CreateAvatarsResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarProcessing))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice8), TypeInfoPropertyName = "Voice82")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice15), TypeInfoPropertyName = "Voice152")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfCreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceDiscriminatorType), TypeInfoPropertyName = "CreateAvatarsResponseAvatarProcessingVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarReady))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice9), TypeInfoPropertyName = "Voice92")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice16), TypeInfoPropertyName = "Voice162")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfCreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "CreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarReadyVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarReadyVoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarReadyVoiceDiscriminatorType), TypeInfoPropertyName = "CreateAvatarsResponseAvatarReadyVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarFailed))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice10), TypeInfoPropertyName = "Voice102")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice17), TypeInfoPropertyName = "Voice172")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfCreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "CreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarFailedVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarFailedVoiceDiscriminator))]
@@ -1021,38 +1308,31 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetAvatarConversationsResponseVariant3TranscriptItemToolResult>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarConversationsResponseVariant3TranscriptItemToolResult))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetAvatarConversationsResponseVariant3Tool>))]
-    internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarConversationsResponseVariant3Tool))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarConversationsResponseVariant3ToolType), TypeInfoPropertyName = "GetAvatarConversationsResponseVariant3ToolType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarConversationsResponseDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarConversationsResponseDiscriminatorStatus), TypeInfoPropertyName = "GetAvatarConversationsResponseDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponse2), TypeInfoPropertyName = "GetAvatarsResponse22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarProcessing))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice11), TypeInfoPropertyName = "Voice112")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice12), TypeInfoPropertyName = "Voice122")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfGetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "GetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarProcessingVoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarProcessingVoiceDiscriminatorType), TypeInfoPropertyName = "GetAvatarsResponseAvatarProcessingVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarReady))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice12), TypeInfoPropertyName = "Voice122")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice13), TypeInfoPropertyName = "Voice132")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfGetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "GetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarReadyVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarReadyVoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarReadyVoiceDiscriminatorType), TypeInfoPropertyName = "GetAvatarsResponseAvatarReadyVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarFailed))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice13), TypeInfoPropertyName = "Voice132")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice14), TypeInfoPropertyName = "Voice142")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfGetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "GetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarFailedVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarFailedVoiceDiscriminator))]
@@ -1061,22 +1341,25 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDiscriminatorStatus), TypeInfoPropertyName = "GetAvatarsResponseDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponse), TypeInfoPropertyName = "PatchAvatarsResponse2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarProcessing))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice14), TypeInfoPropertyName = "Voice142")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice18), TypeInfoPropertyName = "Voice182")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfPatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarProcessingVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarProcessingVoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarProcessingVoiceDiscriminatorType), TypeInfoPropertyName = "PatchAvatarsResponseAvatarProcessingVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarReady))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice15), TypeInfoPropertyName = "Voice152")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice19), TypeInfoPropertyName = "Voice192")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.PatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfPatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "PatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarReadyVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarReadyVoiceDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarReadyVoiceDiscriminatorType), TypeInfoPropertyName = "PatchAvatarsResponseAvatarReadyVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarFailed))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice16), TypeInfoPropertyName = "Voice162")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice20), TypeInfoPropertyName = "Voice202")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.PatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>), TypeInfoPropertyName = "AnyOfPatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId), TypeInfoPropertyName = "PatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarFailedVoiceCustomVoiceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarFailedVoiceDiscriminator))]
@@ -1121,101 +1404,143 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseVariant5))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseVariant5Cost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseVariant6))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetTasksResponseVariant6Layer>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseVariant6Layer))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseVariant6LayerBoundingBox))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<double>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseVariant6Cost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseDiscriminatorStatus), TypeInfoPropertyName = "GetTasksResponseDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorResponseEstimatedCost))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVectorResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.AnyOf<string, double?>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string, double?>), TypeInfoPropertyName = "AnyOfStringDouble2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorResponseReasonCode), TypeInfoPropertyName = "CreateImageToVectorResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoResponseIssue))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.AnyOf<string, double?>>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string, double?>), TypeInfoPropertyName = "AnyOfStringDouble2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoResponseReasonCode), TypeInfoPropertyName = "CreateImageToVideoResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToVideoResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoResponseReasonCode), TypeInfoPropertyName = "CreateTextToVideoResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoResponseReasonCode), TypeInfoPropertyName = "CreateVideoToVideoResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToImageResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageResponseReasonCode), TypeInfoPropertyName = "CreateTextToImageResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageUpscaleResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleResponseReasonCode), TypeInfoPropertyName = "CreateImageUpscaleResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoUpscaleResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoUpscaleResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoUpscaleResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoUpscaleResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoUpscaleResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoUpscaleResponseReasonCode), TypeInfoPropertyName = "CreateVideoUpscaleResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoUpscaleResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToHdrResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToHdrResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToHdrResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToHdrResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToHdrResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToHdrResponseReasonCode), TypeInfoPropertyName = "CreateVideoToHdrResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToHdrResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateCharacterPerformanceResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateCharacterPerformanceResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateCharacterPerformanceResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateCharacterPerformanceResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateCharacterPerformanceResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateCharacterPerformanceResponseReasonCode), TypeInfoPropertyName = "CreateCharacterPerformanceResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateCharacterPerformanceResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSoundEffectResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSoundEffectResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSoundEffectResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateSoundEffectResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSoundEffectResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSoundEffectResponseReasonCode), TypeInfoPropertyName = "CreateSoundEffectResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSoundEffectResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToAudioResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToAudioResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToAudioResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVideoToAudioResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToAudioResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToAudioResponseReasonCode), TypeInfoPropertyName = "CreateVideoToAudioResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToAudioResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSpeechToSpeechResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSpeechToSpeechResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSpeechToSpeechResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateSpeechToSpeechResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSpeechToSpeechResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSpeechToSpeechResponseReasonCode), TypeInfoPropertyName = "CreateSpeechToSpeechResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSpeechToSpeechResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToSpeechResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechResponseReasonCode), TypeInfoPropertyName = "CreateTextToSpeechResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicResponseEstimatedCost))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToMusicResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicResponseReasonCode), TypeInfoPropertyName = "CreateTextToMusicResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVoiceDubbingResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingResponseReasonCode), TypeInfoPropertyName = "CreateVoiceDubbingResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceIsolationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceIsolationResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceIsolationResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateVoiceIsolationResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceIsolationResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceIsolationResponseReasonCode), TypeInfoPropertyName = "CreateVoiceIsolationResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceIsolationResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRouting))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettings))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor), TypeInfoPropertyName = "CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedInput))]
+    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRoutingEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRoutingCapacityFallback))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateVideoResponseVariant1, global::Runway.CreateGenerateVideoResponseVariant2>), TypeInfoPropertyName = "AnyOfCreateGenerateVideoResponseVariant1CreateGenerateVideoResponseVariant22")]
@@ -1267,17 +1592,26 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappUsageResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetOrganizationWebappUsageResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappUsageResponseDataItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemStatus), TypeInfoPropertyName = "GetOrganizationWebappUsageResponseDataItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemOutputType), TypeInfoPropertyName = "GetOrganizationWebappUsageResponseDataItemOutputType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemType), TypeInfoPropertyName = "GetOrganizationWebappUsageResponseDataItemType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetOrganizationWebappAuditLogsResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponseDataItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponseDataItemAction), TypeInfoPropertyName = "GetOrganizationWebappAuditLogsResponseDataItemAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponseDataItemMetadata))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>), TypeInfoPropertyName = "AnyOfStringDoubleBooleanDictionaryStringBoolean2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, bool>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponseAction), TypeInfoPropertyName = "GetOrganizationWebappAuditLogsResponseAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponseMetadata))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>), TypeInfoPropertyName = "AnyOfStringDoubleBooleanDictionaryStringBoolean2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, bool>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappMembersResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetOrganizationWebappMembersResponseDataItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappMembersResponseDataItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemRole), TypeInfoPropertyName = "GetOrganizationWebappMembersResponseDataItemRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemStatus), TypeInfoPropertyName = "GetOrganizationWebappMembersResponseDataItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemDeactivationReason), TypeInfoPropertyName = "GetOrganizationWebappMembersResponseDataItemDeactivationReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationResponseTier))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::Runway.GetOrganizationResponseTierModels2>))]
@@ -1297,6 +1631,10 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateOrganizationUsageResponseResultsByApiKeyItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateOrganizationUsageResponseResultsByApiKeyItemUsedCredit>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateOrganizationUsageResponseResultsByApiKeyItemUsedCredit))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateOrganizationUsageResponseResultsByTagItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateOrganizationUsageResponseResultsByTagItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateOrganizationUsageResponseResultsByTagItemUsedCredit>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateOrganizationUsageResponseResultsByTagItemUsedCredit))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateUploadsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateUploadsResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponse))]
@@ -1304,42 +1642,49 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesAdLocalizationResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode), TypeInfoPropertyName = "CreateRecipesAdLocalizationResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesMarketingStockImageResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode), TypeInfoPropertyName = "CreateRecipesMarketingStockImageResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesProductAdResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponseReasonCode), TypeInfoPropertyName = "CreateRecipesProductAdResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesProductCampaignImageResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode), TypeInfoPropertyName = "CreateRecipesProductCampaignImageResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesProductSwapResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode), TypeInfoPropertyName = "CreateRecipesProductSwapResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesMultiShotVideoResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode), TypeInfoPropertyName = "CreateRecipesMultiShotVideoResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponseEstimatedCost))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponse2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateRecipesProductUgcResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode), TypeInfoPropertyName = "CreateRecipesProductUgcResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetRoutersResponseDataItem>))]
@@ -1388,8 +1733,8 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem), TypeInfoPropertyName = "GetRoutersRequestsResponseDataItemEmptiedByItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetVoicesResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.DataItem2>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.DataItem2), TypeInfoPropertyName = "DataItem22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.DataItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.DataItem), TypeInfoPropertyName = "DataItem2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetVoicesResponseDataItemVoiceProcessing))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetVoicesResponseDataItemVoiceReady))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetVoicesResponseDataItemVoiceFailed))]
@@ -1411,10 +1756,10 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoicesPreviewResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateWorkflowsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateWorkflowsResponse2))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowsResponse))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowsResponseGraph))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowsResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowsResponseGraph))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowsResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowsResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetWorkflowsResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowsResponseDataItem))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetWorkflowsResponseDataItemVersion>))]
@@ -1438,12 +1783,66 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowInvocationsResponseDiscriminator))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowInvocationsResponseDiscriminatorStatus), TypeInfoPropertyName = "GetWorkflowInvocationsResponseDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowInvocationsResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshResponseEstimatedCost))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateTextToMeshResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshResponseReasonCode), TypeInfoPropertyName = "CreateTextToMeshResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshResponseEstimatedCost))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateImageToMeshResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshResponseReasonCode), TypeInfoPropertyName = "CreateImageToMeshResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshResponse3))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRouting))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettings))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor), TypeInfoPropertyName = "CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedInput))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingEstimatedCost))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingCapacityFallback))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateMeshResponseVariant1, global::Runway.CreateGenerateMeshResponseVariant2>), TypeInfoPropertyName = "AnyOfCreateGenerateMeshResponseVariant1CreateGenerateMeshResponseVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateGenerateMeshResponseVariant1PipelineItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter), TypeInfoPropertyName = "CreateGenerateMeshResponseVariant1PipelineItemFilter2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem), TypeInfoPropertyName = "CreateGenerateMeshResponseVariant1EmptiedByItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponse4))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponse5))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetModelCatalogResponseModel>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModel))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelMedium), TypeInfoPropertyName = "GetModelCatalogResponseModelMedium2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetModelCatalogResponseModelEntrie>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelEntrie))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelEntrieState), TypeInfoPropertyName = "GetModelCatalogResponseModelEntrieState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelEntriePrice))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelEntriePriceUnit), TypeInfoPropertyName = "GetModelCatalogResponseModelEntriePriceUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelEntriePriceQuantityRounding), TypeInfoPropertyName = "GetModelCatalogResponseModelEntriePriceQuantityRounding2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.GetModelCatalogResponseUngroupedEntrie>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseUngroupedEntrie))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseUngroupedEntrieState), TypeInfoPropertyName = "GetModelCatalogResponseUngroupedEntrieState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePrice))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceUnit), TypeInfoPropertyName = "GetModelCatalogResponseUngroupedEntriePriceUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceQuantityRounding), TypeInfoPropertyName = "GetModelCatalogResponseUngroupedEntriePriceQuantityRounding2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioResponseEstimatedCost))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioResponse2))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Runway.CreateAudioToAudioResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioResponseIssue))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioResponseReasonCode), TypeInfoPropertyName = "CreateAudioToAudioResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioResponse3))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice?), TypeInfoPropertyName = "NullableVoice2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsRequestVoiceRunwayLivePresetVoicePresetId?), TypeInfoPropertyName = "NullableCreateAvatarsRequestVoiceRunwayLivePresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Guid?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsRequestVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateAvatarsRequestVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsRequestImageProcessing?), TypeInfoPropertyName = "NullableCreateAvatarsRequestImageProcessing2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice2?), TypeInfoPropertyName = "NullableVoice22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice8?), TypeInfoPropertyName = "NullableVoice82")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsRequestVoiceRunwayLivePresetVoicePresetId?), TypeInfoPropertyName = "NullablePatchAvatarsRequestVoiceRunwayLivePresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsRequestVoiceDiscriminatorType?), TypeInfoPropertyName = "NullablePatchAvatarsRequestVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsRequestImageProcessing?), TypeInfoPropertyName = "NullablePatchAvatarsRequestImageProcessing2")]
@@ -1451,7 +1850,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestAvatarRunwayPresetAvatarPresetId?), TypeInfoPropertyName = "NullableCreateAvatarVideosRequestAvatarRunwayPresetAvatarPresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestAvatarDiscriminatorType?), TypeInfoPropertyName = "NullableCreateAvatarVideosRequestAvatarDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Speech?), TypeInfoPropertyName = "NullableSpeech2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice3?), TypeInfoPropertyName = "NullableVoice32")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice2?), TypeInfoPropertyName = "NullableVoice22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestSpeechTextInputVoiceRunwayPresetVoicePresetId?), TypeInfoPropertyName = "NullableCreateAvatarVideosRequestSpeechTextInputVoiceRunwayPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestSpeechTextInputVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateAvatarVideosRequestSpeechTextInputVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarVideosRequestSpeechDiscriminatorType?), TypeInfoPropertyName = "NullableCreateAvatarVideosRequestSpeechDiscriminatorType2")]
@@ -1473,6 +1872,9 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Integration?), TypeInfoPropertyName = "NullableIntegration2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRealtimeSessionsRequestGwm1AvatarsIntegrationDiscriminatorType?), TypeInfoPropertyName = "NullableCreateRealtimeSessionsRequestGwm1AvatarsIntegrationDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRealtimeSessionsRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateRealtimeSessionsRequestDiscriminatorModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorRequest?), TypeInfoPropertyName = "NullableCreateImageToVectorRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorRequestIdeogramVectorVectorizationMode?), TypeInfoPropertyName = "NullableCreateImageToVectorRequestIdeogramVectorVectorizationMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateImageToVectorRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequest?), TypeInfoPropertyName = "NullableCreateImageToVideoRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGen45PromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestGen45PromptImagePromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGen45Ratio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestGen45Ratio2")]
@@ -1527,23 +1929,16 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKlingO3StandardReferencesReferenceImagePosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestKlingO3StandardReferencesReferenceImagePosition2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2PromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestSeedance2PromptImagePromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2PromptImagePromptImagePosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2PromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2Bitrate?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2Bitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<int?, string>?), TypeInfoPropertyName = "NullableAnyOfInt32String2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2Ratio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2FastPromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestSeedance2FastPromptImagePromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2FastPromptImagePromptImagePosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2FastPromptImagePromptImagePosition2")]
-    internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2FastBitrate?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2FastBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2FastRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2FastRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestSeedance2MiniPromptImagePromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImagePosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2MiniPromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniBitrate?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2MiniBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance2MiniRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGeminiOmniFlashPromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestGeminiOmniFlashPromptImagePromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlashRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestGeminiOmniFlashRatio2")]
@@ -1566,10 +1961,28 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGrokImagine15LitePromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestGrokImagine15LitePromptImagePromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGrokImagine15LiteRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestGrokImagine15LiteRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4Ratio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestKling4Ratio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestKling4FlashRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestKling4FlashRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImagePosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImagePosition2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12Ratio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestGeminiOmniFlash12Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4FlashPromptImageVariant2Item>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestKling4FlashPromptImageVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedResolution?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHailuo3HighspeedResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHailuo3HighspeedRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteResolution?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHailuo3LiteResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2Item>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestHailuo3LitePromptImageVariant2Item2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHailuo3LiteRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestSeedance25FlashPromptImagePromptImage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashOutputFormat?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance25FlashOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestSeedance25FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestHappywanPromptImagePromptImage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImagePosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHappywanPromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHappywanRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateImageToVideoRequestHappywanPrimePromptImagePromptImage2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePosition?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHappywanPrimePromptImagePromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestHappywanPrimeRatio?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestHappywanPrimeRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateImageToVideoRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequest?), TypeInfoPropertyName = "NullableCreateTextToVideoRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGen45Ratio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestGen45Ratio2")]
@@ -1594,8 +2007,11 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKlingO3ProRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestKlingO3ProRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKlingO3StandardProviderSettingsShotType?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestKlingO3StandardProviderSettingsShotType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKlingO3StandardRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestKlingO3StandardRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2Bitrate?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance2Bitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2Ratio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance2Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2FastBitrate?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance2FastBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2FastRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance2FastRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniBitrate?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance2MiniBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance2MiniRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlashRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestGeminiOmniFlashRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGrokImagine15Resolution?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestGrokImagine15Resolution2")]
@@ -1609,14 +2025,32 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25Ratio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance25Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGrokImagine15LiteRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestGrokImagine15LiteRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4Ratio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestKling4Ratio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4FlashRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestKling4FlashRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestGeminiOmniFlash12Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestKling4FlashRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestKling4FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedResolution?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestHailuo3HighspeedResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestHailuo3HighspeedRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteResolution?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestHailuo3LiteResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestHailuo3LiteRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashOutputFormat?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance25FlashOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestSeedance25FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestHappywanRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeRatio?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestHappywanPrimeRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateTextToVideoRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequest?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateVideoToVideoRequestVariant1KeyframeVariant1, global::Runway.CreateVideoToVideoRequestVariant1KeyframeVariant2>?), TypeInfoPropertyName = "NullableAnyOfCreateVideoToVideoRequestVariant1KeyframeVariant1CreateVideoToVideoRequestVariant1KeyframeVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestVariant1TargetAspectRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestVariant1TargetAspectRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestVariant1ContentModerationPublicFigureThreshold?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestVariant1ContentModerationPublicFigureThreshold2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestVariant1OutputFormat?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestVariant1OutputFormat2")]
+    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestVariant1ProresProfile?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestVariant1ProresProfile2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKlingO34kProviderSettingsShotType?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestKlingO34kProviderSettingsShotType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestKlingO34kReferencesPromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateVideoToVideoRequestKlingO34kReferencesPromptImage2")]
@@ -1629,8 +2063,11 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKlingO3StandardProviderSettingsShotType?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestKlingO3StandardProviderSettingsShotType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestKlingO3StandardReferencesPromptImage>>?), TypeInfoPropertyName = "NullableAnyOfStringIListCreateVideoToVideoRequestKlingO3StandardReferencesPromptImage2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKlingO3StandardReferencesPromptImagePosition?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestKlingO3StandardReferencesPromptImagePosition2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2Bitrate?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance2Bitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2Ratio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance2Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastBitrate?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance2FastBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance2FastRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniBitrate?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance2MiniBitrate2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance2MiniRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash11Mode?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestGeminiOmniFlash11Mode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash11Ratio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestGeminiOmniFlash11Ratio2")]
@@ -1638,9 +2075,21 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25Mode?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance25Mode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25Ratio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance25Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4Ratio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestKling4Ratio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestKling4FlashRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Mode?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestGeminiOmniFlash12Mode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Resolution?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestGeminiOmniFlash12Resolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Ratio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestGeminiOmniFlash12Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestKling4FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedResolution?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestHailuo3HighspeedResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestHailuo3HighspeedRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteResolution?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestHailuo3LiteResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestHailuo3LiteRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashOutputFormat?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance25FlashOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashMode?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance25FlashMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestSeedance25FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanMode?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestHappywanMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestHappywanRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeMode?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestHappywanPrimeMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeRatio?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestHappywanPrimeRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateVideoToVideoRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequest?), TypeInfoPropertyName = "NullableCreateTextToImageRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGen4ImageTurboRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGen4ImageTurboRatio2")]
@@ -1686,15 +2135,31 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestRecraftV41FlashRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestRecraftV41FlashRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestRecraftV41FlashOutputFormat?), TypeInfoPropertyName = "NullableCreateTextToImageRequestRecraftV41FlashOutputFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestRecraftV41VectorRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestRecraftV41VectorRatio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGemini25FlashRatio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareRatio2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareQuality2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareBackground2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogramVectorQuality?), TypeInfoPropertyName = "NullableCreateTextToImageRequestIdeogramVectorQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstOutputFormat?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26SunburstOutputFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26SunburstRatio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstQuality?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26SunburstQuality2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstBackground?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26SunburstBackground2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26SunburstReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstBackground?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26SunburstBackground2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareOutputFormat?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareReasoningEffort2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGptImage26FlareBackground2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersResolution?), TypeInfoPropertyName = "NullableCreateTextToImageRequestSeedream5ProLayersResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOutputFormat?), TypeInfoPropertyName = "NullableCreateTextToImageRequestSeedream5ProLayersOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOptimizePromptMode?), TypeInfoPropertyName = "NullableCreateTextToImageRequestSeedream5ProLayersOptimizePromptMode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55Ratio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestSeedream55Ratio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55OutputFormat?), TypeInfoPropertyName = "NullableCreateTextToImageRequestSeedream55OutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55Background?), TypeInfoPropertyName = "NullableCreateTextToImageRequestSeedream55Background2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55LayersResolution?), TypeInfoPropertyName = "NullableCreateTextToImageRequestSeedream55LayersResolution2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestSeedream55LayersOutputFormat?), TypeInfoPropertyName = "NullableCreateTextToImageRequestSeedream55LayersOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestMinimaxH3ImageRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestMinimaxH3ImageRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestGemini25FlashRatio2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46Quality?), TypeInfoPropertyName = "NullableCreateTextToImageRequestIdeogram46Quality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46MagicPrompt?), TypeInfoPropertyName = "NullableCreateTextToImageRequestIdeogram46MagicPrompt2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46Background?), TypeInfoPropertyName = "NullableCreateTextToImageRequestIdeogram46Background2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestIdeogram46Ratio?), TypeInfoPropertyName = "NullableCreateTextToImageRequestIdeogram46Ratio2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateTextToImageRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleRequest?), TypeInfoPropertyName = "NullableCreateImageUpscaleRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleRequestMagnificPrecisionUpscalerV2Flavor?), TypeInfoPropertyName = "NullableCreateImageUpscaleRequestMagnificPrecisionUpscalerV2Flavor2")]
@@ -1730,14 +2195,22 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSpeechToSpeechRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateSpeechToSpeechRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequest?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestSeedAudioOutputFormat?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestSeedAudioOutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice4?), TypeInfoPropertyName = "NullableVoice42")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4VoiceRunwayPresetVoicePresetId?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenV4VoiceRunwayPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4VoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenV4VoiceDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice5?), TypeInfoPropertyName = "NullableVoice52")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenMultilingualV2VoiceRunwayPresetVoicePresetId?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenMultilingualV2VoiceRunwayPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenMultilingualV2VoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenMultilingualV2VoiceDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice6?), TypeInfoPropertyName = "NullableVoice62")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3VoiceRunwayPresetVoicePresetId?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenV3VoiceRunwayPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3VoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenV3VoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV3ApplyTextNormalization?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenV3ApplyTextNormalization2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice7?), TypeInfoPropertyName = "NullableVoice72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetId?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetId2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateTextToSpeechRequestDiscriminatorModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicRequest?), TypeInfoPropertyName = "NullableCreateTextToMusicRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateTextToMusicRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingRequest?), TypeInfoPropertyName = "NullableCreateVoiceDubbingRequest2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingRequestElevenVoiceDubbingTargetLang?), TypeInfoPropertyName = "NullableCreateVoiceDubbingRequestElevenVoiceDubbingTargetLang2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateVoiceDubbingRequestDiscriminatorModel2")]
@@ -1753,7 +2226,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateImageRequestInputResolution?), TypeInfoPropertyName = "NullableCreateGenerateImageRequestInputResolution2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateImageRequestInputContentModerationPublicFigureThreshold?), TypeInfoPropertyName = "NullableCreateGenerateImageRequestInputContentModerationPublicFigureThreshold2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputType?), TypeInfoPropertyName = "NullableCreateGenerateAudioRequestInputType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice4?), TypeInfoPropertyName = "NullableVoice42")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice3?), TypeInfoPropertyName = "NullableVoice32")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceAudioPresetVoicePresetId?), TypeInfoPropertyName = "NullableCreateGenerateAudioRequestInputVoiceAudioPresetVoicePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioRequestInputVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateGenerateAudioRequestInputVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.DateTime?))]
@@ -1787,27 +2260,62 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.NodeOutputs?), TypeInfoPropertyName = "NullableNodeOutputs2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string, double?, bool?>?), TypeInfoPropertyName = "NullableAnyOfStringDoubleBoolean2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateWorkflowsRequestNodeOutputsDiscriminatorType?), TypeInfoPropertyName = "NullableCreateWorkflowsRequestNodeOutputsDiscriminatorType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequest?), TypeInfoPropertyName = "NullableCreateTextToMeshRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestTripo3dH31TextureQuality?), TypeInfoPropertyName = "NullableCreateTextToMeshRequestTripo3dH31TextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestTripo3dH31GeometryQuality?), TypeInfoPropertyName = "NullableCreateTextToMeshRequestTripo3dH31GeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestHunyuan3d31ProGenerateType?), TypeInfoPropertyName = "NullableCreateTextToMeshRequestHunyuan3d31ProGenerateType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateTextToMeshRequestDiscriminatorModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequest?), TypeInfoPropertyName = "NullableCreateImageToMeshRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureQuality?), TypeInfoPropertyName = "NullableCreateImageToMeshRequestTripo3dH31TextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31GeometryQuality?), TypeInfoPropertyName = "NullableCreateImageToMeshRequestTripo3dH31GeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImageType?), TypeInfoPropertyName = "NullableCreateImageToMeshRequestTripo3dH31ReferenceImageType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureAlignment?), TypeInfoPropertyName = "NullableCreateImageToMeshRequestTripo3dH31TextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestTripo3dH31Orientation?), TypeInfoPropertyName = "NullableCreateImageToMeshRequestTripo3dH31Orientation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProGenerateType?), TypeInfoPropertyName = "NullableCreateImageToMeshRequestHunyuan3d31ProGenerateType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImageType?), TypeInfoPropertyName = "NullableCreateImageToMeshRequestHunyuan3d31ProReferenceImageType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateImageToMeshRequestDiscriminatorModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateMeshRequestInputFromText, global::Runway.CreateGenerateMeshRequestInputFromReferenceImages>?), TypeInfoPropertyName = "NullableAnyOfCreateGenerateMeshRequestInputFromTextCreateGenerateMeshRequestInputFromReferenceImages2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromTextGeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromTextTextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromTextTextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromTextOrientation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesTextureQuality2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation?), TypeInfoPropertyName = "NullableCreateGenerateMeshRequestInputFromReferenceImagesOrientation2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioRequest?), TypeInfoPropertyName = "NullableCreateAudioToAudioRequest2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioRequestSeedAudio15OutputFormat?), TypeInfoPropertyName = "NullableCreateAudioToAudioRequestSeedAudio15OutputFormat2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioRequestDiscriminatorModel?), TypeInfoPropertyName = "NullableCreateAudioToAudioRequestDiscriminatorModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetDocumentsSort?), TypeInfoPropertyName = "NullableGetDocumentsSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetDocumentsOrder?), TypeInfoPropertyName = "NullableGetDocumentsOrder2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.DataItem?), TypeInfoPropertyName = "NullableDataItem2_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice5?), TypeInfoPropertyName = "NullableVoice52")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogIncludeSchema?), TypeInfoPropertyName = "NullableGetModelCatalogIncludeSchema2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogIncludePrice?), TypeInfoPropertyName = "NullableGetModelCatalogIncludePrice2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.DataItem2?), TypeInfoPropertyName = "NullableDataItem22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice9?), TypeInfoPropertyName = "NullableVoice92")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfGetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableGetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableGetAvatarsResponseDataItemAvatarProcessingVoiceDiscriminatorType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice6?), TypeInfoPropertyName = "NullableVoice62")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice10?), TypeInfoPropertyName = "NullableVoice102")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfGetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableGetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableGetAvatarsResponseDataItemAvatarReadyVoiceDiscriminatorType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice7?), TypeInfoPropertyName = "NullableVoice72")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice11?), TypeInfoPropertyName = "NullableVoice112")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfGetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableGetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableGetAvatarsResponseDataItemAvatarFailedVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDataItemDiscriminatorStatus?), TypeInfoPropertyName = "NullableGetAvatarsResponseDataItemDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponse?), TypeInfoPropertyName = "NullableCreateAvatarsResponse2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice8?), TypeInfoPropertyName = "NullableVoice82")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice15?), TypeInfoPropertyName = "NullableVoice152")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfCreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableCreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarProcessingVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateAvatarsResponseAvatarProcessingVoiceDiscriminatorType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice9?), TypeInfoPropertyName = "NullableVoice92")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice16?), TypeInfoPropertyName = "NullableVoice162")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfCreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableCreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarReadyVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateAvatarsResponseAvatarReadyVoiceDiscriminatorType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice10?), TypeInfoPropertyName = "NullableVoice102")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice17?), TypeInfoPropertyName = "NullableVoice172")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfCreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableCreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseAvatarFailedVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableCreateAvatarsResponseAvatarFailedVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAvatarsResponseDiscriminatorStatus?), TypeInfoPropertyName = "NullableCreateAvatarsResponseDiscriminatorStatus2")]
@@ -1826,24 +2334,30 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarConversationsResponseVariant3ToolType?), TypeInfoPropertyName = "NullableGetAvatarConversationsResponseVariant3ToolType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarConversationsResponseDiscriminatorStatus?), TypeInfoPropertyName = "NullableGetAvatarConversationsResponseDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponse2?), TypeInfoPropertyName = "NullableGetAvatarsResponse22")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice11?), TypeInfoPropertyName = "NullableVoice112")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice12?), TypeInfoPropertyName = "NullableVoice122")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfGetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableGetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarProcessingVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableGetAvatarsResponseAvatarProcessingVoiceDiscriminatorType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice12?), TypeInfoPropertyName = "NullableVoice122")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice13?), TypeInfoPropertyName = "NullableVoice132")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfGetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableGetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarReadyVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableGetAvatarsResponseAvatarReadyVoiceDiscriminatorType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice13?), TypeInfoPropertyName = "NullableVoice132")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice14?), TypeInfoPropertyName = "NullableVoice142")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.GetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfGetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullableGetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseAvatarFailedVoiceDiscriminatorType?), TypeInfoPropertyName = "NullableGetAvatarsResponseAvatarFailedVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetAvatarsResponseDiscriminatorStatus?), TypeInfoPropertyName = "NullableGetAvatarsResponseDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponse?), TypeInfoPropertyName = "NullablePatchAvatarsResponse2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice14?), TypeInfoPropertyName = "NullableVoice142")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice18?), TypeInfoPropertyName = "NullableVoice182")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfPatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullablePatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarProcessingVoiceDiscriminatorType?), TypeInfoPropertyName = "NullablePatchAvatarsResponseAvatarProcessingVoiceDiscriminatorType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice15?), TypeInfoPropertyName = "NullableVoice152")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice19?), TypeInfoPropertyName = "NullableVoice192")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.PatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfPatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullablePatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarReadyVoiceDiscriminatorType?), TypeInfoPropertyName = "NullablePatchAvatarsResponseAvatarReadyVoiceDiscriminatorType2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice16?), TypeInfoPropertyName = "NullableVoice162")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.Voice20?), TypeInfoPropertyName = "NullableVoice202")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.PatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>?), TypeInfoPropertyName = "NullableAnyOfPatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetIdString2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?), TypeInfoPropertyName = "NullablePatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseAvatarFailedVoiceDiscriminatorType?), TypeInfoPropertyName = "NullablePatchAvatarsResponseAvatarFailedVoiceDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchAvatarsResponseDiscriminatorStatus?), TypeInfoPropertyName = "NullablePatchAvatarsResponseDiscriminatorStatus2")]
@@ -1855,6 +2369,22 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponse?), TypeInfoPropertyName = "NullableGetTasksResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetTasksResponseDiscriminatorStatus?), TypeInfoPropertyName = "NullableGetTasksResponseDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string, double?>?), TypeInfoPropertyName = "NullableAnyOfStringDouble2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVectorResponseReasonCode?), TypeInfoPropertyName = "NullableCreateImageToVectorResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToVideoResponseReasonCode?), TypeInfoPropertyName = "NullableCreateImageToVideoResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToVideoResponseReasonCode?), TypeInfoPropertyName = "NullableCreateTextToVideoResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToVideoResponseReasonCode?), TypeInfoPropertyName = "NullableCreateVideoToVideoResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToImageResponseReasonCode?), TypeInfoPropertyName = "NullableCreateTextToImageResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageUpscaleResponseReasonCode?), TypeInfoPropertyName = "NullableCreateImageUpscaleResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoUpscaleResponseReasonCode?), TypeInfoPropertyName = "NullableCreateVideoUpscaleResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToHdrResponseReasonCode?), TypeInfoPropertyName = "NullableCreateVideoToHdrResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateCharacterPerformanceResponseReasonCode?), TypeInfoPropertyName = "NullableCreateCharacterPerformanceResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSoundEffectResponseReasonCode?), TypeInfoPropertyName = "NullableCreateSoundEffectResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVideoToAudioResponseReasonCode?), TypeInfoPropertyName = "NullableCreateVideoToAudioResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateSpeechToSpeechResponseReasonCode?), TypeInfoPropertyName = "NullableCreateSpeechToSpeechResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToSpeechResponseReasonCode?), TypeInfoPropertyName = "NullableCreateTextToSpeechResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMusicResponseReasonCode?), TypeInfoPropertyName = "NullableCreateTextToMusicResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceDubbingResponseReasonCode?), TypeInfoPropertyName = "NullableCreateVoiceDubbingResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateVoiceIsolationResponseReasonCode?), TypeInfoPropertyName = "NullableCreateVoiceIsolationResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor?), TypeInfoPropertyName = "NullableCreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateVideoResponseVariant1, global::Runway.CreateGenerateVideoResponseVariant2>?), TypeInfoPropertyName = "NullableAnyOfCreateGenerateVideoResponseVariant1CreateGenerateVideoResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateVideoResponseVariant1PipelineItemFilter?), TypeInfoPropertyName = "NullableCreateGenerateVideoResponseVariant1PipelineItemFilter2")]
@@ -1869,12 +2399,24 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateAudioResponseVariant1, global::Runway.CreateGenerateAudioResponseVariant2>?), TypeInfoPropertyName = "NullableAnyOfCreateGenerateAudioResponseVariant1CreateGenerateAudioResponseVariant22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioResponseVariant1PipelineItemFilter?), TypeInfoPropertyName = "NullableCreateGenerateAudioResponseVariant1PipelineItemFilter2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateAudioResponseVariant1EmptiedByItem?), TypeInfoPropertyName = "NullableCreateGenerateAudioResponseVariant1EmptiedByItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemStatus?), TypeInfoPropertyName = "NullableGetOrganizationWebappUsageResponseDataItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemOutputType?), TypeInfoPropertyName = "NullableGetOrganizationWebappUsageResponseDataItemOutputType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemType?), TypeInfoPropertyName = "NullableGetOrganizationWebappUsageResponseDataItemType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponseDataItemAction?), TypeInfoPropertyName = "NullableGetOrganizationWebappAuditLogsResponseDataItemAction2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponseAction?), TypeInfoPropertyName = "NullableGetOrganizationWebappAuditLogsResponseAction2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>?), TypeInfoPropertyName = "NullableAnyOfStringDoubleBooleanDictionaryStringBoolean2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappAuditLogsResponseAction?), TypeInfoPropertyName = "NullableGetOrganizationWebappAuditLogsResponseAction2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemRole?), TypeInfoPropertyName = "NullableGetOrganizationWebappMembersResponseDataItemRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemStatus?), TypeInfoPropertyName = "NullableGetOrganizationWebappMembersResponseDataItemStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemDeactivationReason?), TypeInfoPropertyName = "NullableGetOrganizationWebappMembersResponseDataItemDeactivationReason2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateOrganizationUsageResponseResultUsedCreditModel?), TypeInfoPropertyName = "NullableCreateOrganizationUsageResponseResultUsedCreditModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateOrganizationUsageResponseModel?), TypeInfoPropertyName = "NullableCreateOrganizationUsageResponseModel2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesAdLocalizationResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesMarketingStockImageResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductAdResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesProductAdResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesProductCampaignImageResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesProductSwapResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesMultiShotVideoResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode?), TypeInfoPropertyName = "NullableCreateRecipesProductUgcResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersResponseDataItemSettingsModelsMode?), TypeInfoPropertyName = "NullableGetRoutersResponseDataItemSettingsModelsMode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersResponseDataItemSettingsOptimizeFor?), TypeInfoPropertyName = "NullableGetRoutersResponseDataItemSettingsOptimizeFor2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateRoutersResponseSettingsModelsMode?), TypeInfoPropertyName = "NullableCreateRoutersResponseSettingsModelsMode2")]
@@ -1890,7 +2432,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemPipelineItemVariant3Outcome?), TypeInfoPropertyName = "NullableGetRoutersRequestsResponseDataItemPipelineItemVariant3Outcome2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemPipelineItemDiscriminatorType?), TypeInfoPropertyName = "NullableGetRoutersRequestsResponseDataItemPipelineItemDiscriminatorType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem?), TypeInfoPropertyName = "NullableGetRoutersRequestsResponseDataItemEmptiedByItem2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.DataItem2?), TypeInfoPropertyName = "NullableDataItem22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.DataItem?), TypeInfoPropertyName = "NullableDataItem2_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetVoicesResponseDataItemDiscriminatorStatus?), TypeInfoPropertyName = "NullableGetVoicesResponseDataItemDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetVoicesResponse2?), TypeInfoPropertyName = "NullableGetVoicesResponse22")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetVoicesResponseDiscriminatorStatus?), TypeInfoPropertyName = "NullableGetVoicesResponseDiscriminatorStatus2")]
@@ -1898,6 +2440,20 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.PatchVoicesResponseDiscriminatorStatus?), TypeInfoPropertyName = "NullablePatchVoicesResponseDiscriminatorStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowInvocationsResponse?), TypeInfoPropertyName = "NullableGetWorkflowInvocationsResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetWorkflowInvocationsResponseDiscriminatorStatus?), TypeInfoPropertyName = "NullableGetWorkflowInvocationsResponseDiscriminatorStatus2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateTextToMeshResponseReasonCode?), TypeInfoPropertyName = "NullableCreateTextToMeshResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateImageToMeshResponseReasonCode?), TypeInfoPropertyName = "NullableCreateImageToMeshResponseReasonCode2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor?), TypeInfoPropertyName = "NullableCreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<global::Runway.CreateGenerateMeshResponseVariant1, global::Runway.CreateGenerateMeshResponseVariant2>?), TypeInfoPropertyName = "NullableAnyOfCreateGenerateMeshResponseVariant1CreateGenerateMeshResponseVariant22")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter?), TypeInfoPropertyName = "NullableCreateGenerateMeshResponseVariant1PipelineItemFilter2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem?), TypeInfoPropertyName = "NullableCreateGenerateMeshResponseVariant1EmptiedByItem2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelMedium?), TypeInfoPropertyName = "NullableGetModelCatalogResponseModelMedium2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelEntrieState?), TypeInfoPropertyName = "NullableGetModelCatalogResponseModelEntrieState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelEntriePriceUnit?), TypeInfoPropertyName = "NullableGetModelCatalogResponseModelEntriePriceUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseModelEntriePriceQuantityRounding?), TypeInfoPropertyName = "NullableGetModelCatalogResponseModelEntriePriceQuantityRounding2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseUngroupedEntrieState?), TypeInfoPropertyName = "NullableGetModelCatalogResponseUngroupedEntrieState2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceUnit?), TypeInfoPropertyName = "NullableGetModelCatalogResponseUngroupedEntriePriceUnit2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceQuantityRounding?), TypeInfoPropertyName = "NullableGetModelCatalogResponseUngroupedEntriePriceQuantityRounding2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.CreateAudioToAudioResponseReasonCode?), TypeInfoPropertyName = "NullableCreateAudioToAudioResponseReasonCode2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::System.Guid>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.ToolsItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.ParametersItem>))]
@@ -1968,9 +2524,43 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestGrokImagine15LitePromptImagePromptImage>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestGrokImagine15LitePromptImagePromptImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestKling4Reference>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestKling4FlashReference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestKling4FlashPromptImageVariant2Item>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestKling4FlashPromptImageVariant2Item>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestKling4FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestKling4FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3HighspeedReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3HighspeedReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3HighspeedReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2Item>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2Item>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3LiteReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3LiteReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHailuo3LiteReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImage>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestSeedance25FlashReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImage>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHappywanReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHappywanReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImage>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHappywanPrimeReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoRequestHappywanPrimeReferenceAudioItem>))]
+    internal sealed partial class SourceGenerationContextChunk4 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestKlingO34kProviderSettingsMultiPromptItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHailuo3Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHailuo3ReferenceVideo>))]
@@ -2003,9 +2593,25 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestSeedance25ReferenceVideo>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestSeedance25ReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestKling4Reference>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestKling4FlashReference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Reference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestGeminiOmniFlash12ReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestKling4FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestKling4FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHailuo3HighspeedReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHailuo3HighspeedReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHailuo3HighspeedReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHailuo3LiteReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHailuo3LiteReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHailuo3LiteReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestSeedance25FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestSeedance25FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestSeedance25FlashReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHappywanReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHappywanReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHappywanReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHappywanPrimeReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHappywanPrimeReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoRequestHappywanPrimeReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.AnyOf<global::Runway.CreateVideoToVideoRequestVariant1KeyframeVariant1, global::Runway.CreateVideoToVideoRequestVariant1KeyframeVariant2>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestKlingO34kProviderSettingsMultiPromptItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Runway.AnyOf<string?, global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestKlingO34kReferencesPromptImage>>))]
@@ -2034,23 +2640,29 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestSeedance25ReferenceVideo>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestSeedance25ReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestKling4Reference>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestKling4FlashReference>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Reference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestKling4FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestKling4FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHailuo3HighspeedReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHailuo3LiteReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHailuo3LiteReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHailuo3LiteReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestSeedance25FlashReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestSeedance25FlashReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestSeedance25FlashReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHappywanReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHappywanReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHappywanReferenceAudioItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHappywanPrimeReference>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHappywanPrimeReferenceVideo>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoRequestHappywanPrimeReferenceAudioItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGen4ImageTurboReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGen4ImageReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGptImage2ReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGeminiImage31FlashReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestMuseImageReferenceImage>))]
-    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestSeedream5ProReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestSeedream5LiteReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGrokImagineImage2ReferenceImage>))]
@@ -2064,9 +2676,17 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestIdeogram45ReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestSeedream5FlashReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestNanoBanana21ReferenceImage>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGemini25FlashReferenceImage>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGptImage26FlareReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestIdeogramVectorReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGptImage26SunburstReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGptImage26FlareReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestSeedream5ProLayersReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestSeedream55ReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestSeedream55LayersReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestMinimaxH3ImageReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestGemini25FlashReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageRequestIdeogram46ReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToSpeechRequestGemini38FlashTtsTurn>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToSpeechRequestGemini38FlashLiteTtsTurn>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateVideoRequestInputReferenceImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateVideoRequestInputReferenceVideo>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateVideoRequestInputReferenceAudioItem>))]
@@ -2077,7 +2697,10 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesProductAdRequestStyleImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesProductSwapRequestNewProductImage>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesMultiShotVideoRequestVariant2Shot>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.DataItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImage>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.DataItem2>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetAvatarConversationsResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetAvatarUsageResponseByDayItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetAvatarConversationsResponseVariant1TranscriptItem>))]
@@ -2096,8 +2719,11 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetDocumentsResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetDocumentsResponseDataItemUsedByItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetDocumentsResponseUsedByItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetTasksResponseVariant6Layer>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<double>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVectorResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.AnyOf<string, double?>>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToVideoResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToVideoResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToVideoResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToImageResponseIssue>))]
@@ -2109,6 +2735,7 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVideoToAudioResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateSpeechToSpeechResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToSpeechResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToMusicResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVoiceDubbingResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateVoiceIsolationResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateVideoResponseVariant1PipelineItem>))]
@@ -2119,11 +2746,14 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateAudioResponseVariant1EmptiedByItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetOrganizationWebappUsageResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetOrganizationWebappAuditLogsResponseDataItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetOrganizationWebappMembersResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateOrganizationUsageResponseResult>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateOrganizationUsageResponseResultUsedCredit>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateOrganizationUsageResponseModel>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateOrganizationUsageResponseResultsByApiKeyItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateOrganizationUsageResponseResultsByApiKeyItemUsedCredit>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateOrganizationUsageResponseResultsByTagItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateOrganizationUsageResponseResultsByTagItemUsedCredit>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesAdLocalizationResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesMarketingStockImageResponseIssue>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateRecipesProductAdResponseIssue>))]
@@ -2135,11 +2765,19 @@ namespace Runway
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetRoutersRequestsResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.PipelineItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetRoutersRequestsResponseDataItemEmptiedByItem>))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.DataItem2>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.DataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetWorkflowsResponseDataItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetWorkflowsResponseDataItemVersion>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.Dictionary<string, global::System.Collections.Generic.List<string>>))]
-    internal sealed partial class SourceGenerationContextChunk4 : global::System.Text.Json.Serialization.JsonSerializerContext
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateTextToMeshResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateImageToMeshResponseIssue>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateMeshResponseVariant1PipelineItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetModelCatalogResponseModel>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetModelCatalogResponseModelEntrie>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.GetModelCatalogResponseUngroupedEntrie>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Runway.CreateAudioToAudioResponseIssue>))]
+    internal sealed partial class SourceGenerationContextChunk5 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
     /// <summary>
@@ -2177,16 +2815,17 @@ namespace Runway
                 internal static void AddConverters(global::System.Text.Json.JsonSerializerOptions options)
         {
             options.Converters.Add(new global::Runway.JsonConverters.VoiceJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.Voice2JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice8JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.AvatarJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.SpeechJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.Voice3JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice2JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.CreateRealtimeSessionsRequestJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Avatar2JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.ToolsItemJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.ParametersItemJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.ParametersItem2JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.IntegrationJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateImageToVectorRequestJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.CreateImageToVideoRequestJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.CreateTextToVideoRequestJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.CreateVideoToVideoRequestJsonConverter());
@@ -2201,37 +2840,45 @@ namespace Runway
             options.Converters.Add(new global::Runway.JsonConverters.CreateSpeechToSpeechRequestJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.MediaJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.CreateTextToSpeechRequestJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.CreateVoiceDubbingRequestJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.CreateVoiceIsolationRequestJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice4JsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.CreateRecipesMultiShotVideoRequestJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.FromJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.NodeOutputsJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.DataItemJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice5JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice6JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice7JsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.CreateAvatarsResponseJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.Voice8JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateTextToMusicRequestJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateVoiceDubbingRequestJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateVoiceIsolationRequestJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice3JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateRecipesMultiShotVideoRequestJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.FromJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.NodeOutputsJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateTextToMeshRequestJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateImageToMeshRequestJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateAudioToAudioRequestJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.DataItem2JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice9JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice10JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice11JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.CreateAvatarsResponseJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice15JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice16JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice17JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.AvatarVariant1JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.GetAvatarConversationsResponse2JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.AvatarVariant12JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.AvatarVariant13JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.AvatarVariant14JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.GetAvatarsResponse2JsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.Voice11JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice12JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice13JsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.PatchAvatarsResponseJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.Voice14JsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.Voice15JsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.Voice16JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.PatchAvatarsResponseJsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice18JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice19JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.Voice20JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.GetRealtimeSessionsResponseJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.GetTasksResponseJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.PipelineItemJsonConverter());
-            options.Converters.Add(new global::Runway.JsonConverters.DataItem2JsonConverter());
+            options.Converters.Add(new global::Runway.JsonConverters.DataItemJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.GetVoicesResponse2JsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.PatchVoicesResponseJsonConverter());
             options.Converters.Add(new global::Runway.JsonConverters.GetWorkflowInvocationsResponseJsonConverter());
@@ -2268,15 +2915,22 @@ namespace Runway
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGrokImagine15LitePromptImagePromptImage>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
-            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImage>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4FlashPromptImageVariant2Item>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2Item>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2Item>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImage>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImage>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImage>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateVideoToVideoRequestVariant1KeyframeVariant1, global::Runway.CreateVideoToVideoRequestVariant1KeyframeVariant2>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestKlingO34kReferencesPromptImage>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<global::Runway.CreateVideoToVideoRequestKlingO3ProReferencesPromptImage>>());
@@ -2286,13 +2940,30 @@ namespace Runway
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string?, global::System.Collections.Generic.IList<object>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, int?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateTextToImageRequestSeedream5LiteRatio?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateGenerateVideoRequestInputKeyframeVariant1, global::Runway.CreateGenerateVideoRequestInputKeyframeVariant2>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateGenerateMeshRequestInputFromText, global::Runway.CreateGenerateMeshRequestInputFromReferenceImages>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.GetAvatarsResponseDataItemAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.GetAvatarsResponseDataItemAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<object, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<object, string>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<object, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.GetAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.GetAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.GetAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.PatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.PatchAvatarsResponseAvatarFailedVoiceRunwayLivePresetVoiceResponsePresetId?, string>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
@@ -2312,12 +2983,18 @@ namespace Runway
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateGenerateAudioResponseVariant1, global::Runway.CreateGenerateAudioResponseVariant2>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?, bool?, global::System.Collections.Generic.Dictionary<string, bool>>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
+            options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.CreateGenerateMeshResponseVariant1, global::Runway.CreateGenerateMeshResponseVariant2>());
             options.Converters.Add(new global::Runway.JsonConverters.AnyOfJsonConverter<string, double?>());
             options.Converters.Add(new global::Runway.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
@@ -2420,6 +3097,14 @@ namespace Runway
                     || typeToConvert == typeof(global::Runway.CreateRealtimeSessionsRequestDiscriminatorModel)
 
                     || typeToConvert == typeof(global::Runway.CreateRealtimeSessionsRequestDiscriminatorModel?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVectorRequestIdeogramVectorVectorizationMode)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVectorRequestIdeogramVectorVectorizationMode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVectorRequestDiscriminatorModel)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVectorRequestDiscriminatorModel?)
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestGen45Ratio)
 
@@ -2565,6 +3250,10 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2PromptImagePromptImagePosition?)
 
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2Bitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2Bitrate?)
+
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2Ratio)
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2Ratio?)
@@ -2573,6 +3262,10 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2FastPromptImagePromptImagePosition?)
 
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2FastBitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2FastBitrate?)
+
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2FastRatio)
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2FastRatio?)
@@ -2580,6 +3273,10 @@ namespace Runway
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImagePosition)
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImagePosition?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniBitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniBitrate?)
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniRatio)
 
@@ -2641,10 +3338,6 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestKling4Ratio?)
 
-                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestKling4FlashRatio)
-
-                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestKling4FlashRatio?)
-
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImagePosition)
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImagePosition?)
@@ -2652,6 +3345,58 @@ namespace Runway
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12Ratio)
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12Ratio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedResolution)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedResolution?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPosition)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPosition?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteResolution)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteResolution?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPosition)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPosition?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePosition)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePosition?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashOutputFormat)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashOutputFormat?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImagePosition)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImagePosition?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePosition)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePosition?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPrimeRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPrimeRatio?)
 
                     || typeToConvert == typeof(global::Runway.CreateImageToVideoRequestDiscriminatorModel)
 
@@ -2745,13 +3490,25 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestKlingO3StandardRatio?)
 
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2Bitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2Bitrate?)
+
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2Ratio)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2Ratio?)
 
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2FastBitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2FastBitrate?)
+
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2FastRatio)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2FastRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniBitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniBitrate?)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniRatio)
 
@@ -2805,13 +3562,45 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestKling4Ratio?)
 
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio?)
+
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestKling4FlashRatio)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestKling4FlashRatio?)
 
-                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio)
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedResolution)
 
-                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio?)
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedResolution?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteResolution)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteResolution?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashOutputFormat)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashOutputFormat?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHappywanRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHappywanRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeRatio?)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToVideoRequestDiscriminatorModel)
 
@@ -2865,13 +3654,25 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKlingO3StandardReferencesPromptImagePosition?)
 
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2Bitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2Bitrate?)
+
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2Ratio)
 
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2Ratio?)
 
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastBitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastBitrate?)
+
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastRatio)
 
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniBitrate)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniBitrate?)
 
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniRatio)
 
@@ -2901,17 +3702,65 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4Ratio?)
 
-                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio)
-
-                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio?)
-
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Mode)
 
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Mode?)
 
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Resolution)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Resolution?)
+
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Ratio)
 
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Ratio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedResolution)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedResolution?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteResolution)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteResolution?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashOutputFormat)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashOutputFormat?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashMode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashMode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanMode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanMode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeMode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeMode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeRatio?)
 
                     || typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestDiscriminatorModel)
 
@@ -3085,25 +3934,13 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateTextToImageRequestRecraftV41VectorRatio?)
 
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio)
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogramVectorQuality)
 
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio?)
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogramVectorQuality?)
 
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio)
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstOutputFormat)
 
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio?)
-
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality)
-
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality?)
-
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground)
-
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground?)
-
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort)
-
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort?)
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstOutputFormat?)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstRatio)
 
@@ -3113,13 +3950,89 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstQuality?)
 
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort?)
+
                     || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstBackground)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstBackground?)
 
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort)
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareOutputFormat)
 
-                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort?)
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareOutputFormat?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersResolution)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersResolution?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOutputFormat)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOutputFormat?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOptimizePromptMode)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOptimizePromptMode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55Ratio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55Ratio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55OutputFormat)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55OutputFormat?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55Background)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55Background?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55LayersResolution)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55LayersResolution?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55LayersOutputFormat)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55LayersOutputFormat?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestMinimaxH3ImageRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestMinimaxH3ImageRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Quality)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Quality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46MagicPrompt)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46MagicPrompt?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Background)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Background?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Ratio)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Ratio?)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToImageRequestDiscriminatorModel)
 
@@ -3249,9 +4162,21 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV3ApplyTextNormalization?)
 
+                    || typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetId)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetId?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorType)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorType?)
+
                     || typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestDiscriminatorModel)
 
                     || typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestDiscriminatorModel?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMusicRequestDiscriminatorModel)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMusicRequestDiscriminatorModel?)
 
                     || typeToConvert == typeof(global::Runway.CreateVoiceDubbingRequestElevenVoiceDubbingTargetLang)
 
@@ -3413,6 +4338,98 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateWorkflowsRequestNodeOutputsDiscriminatorType?)
 
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshRequestTripo3dH31TextureQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshRequestTripo3dH31TextureQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshRequestTripo3dH31GeometryQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshRequestTripo3dH31GeometryQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshRequestHunyuan3d31ProGenerateType)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshRequestHunyuan3d31ProGenerateType?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshRequestDiscriminatorModel)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshRequestDiscriminatorModel?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31GeometryQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31GeometryQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImageType)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImageType?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureAlignment)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureAlignment?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31Orientation)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31Orientation?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProGenerateType)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProGenerateType?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImageType)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImageType?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestDiscriminatorModel)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshRequestDiscriminatorModel?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation?)
+
+                    || typeToConvert == typeof(global::Runway.CreateAudioToAudioRequestSeedAudio15OutputFormat)
+
+                    || typeToConvert == typeof(global::Runway.CreateAudioToAudioRequestSeedAudio15OutputFormat?)
+
+                    || typeToConvert == typeof(global::Runway.CreateAudioToAudioRequestDiscriminatorModel)
+
+                    || typeToConvert == typeof(global::Runway.CreateAudioToAudioRequestDiscriminatorModel?)
+
                     || typeToConvert == typeof(global::Runway.GetDocumentsSort)
 
                     || typeToConvert == typeof(global::Runway.GetDocumentsSort?)
@@ -3420,6 +4437,14 @@ namespace Runway
                     || typeToConvert == typeof(global::Runway.GetDocumentsOrder)
 
                     || typeToConvert == typeof(global::Runway.GetDocumentsOrder?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogIncludeSchema)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogIncludeSchema?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogIncludePrice)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogIncludePrice?)
 
                     || typeToConvert == typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId)
 
@@ -3601,6 +4626,70 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.GetTasksResponseDiscriminatorStatus?)
 
+                    || typeToConvert == typeof(global::Runway.CreateImageToVectorResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVectorResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToVideoResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToVideoResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToVideoResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToImageResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageUpscaleResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageUpscaleResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoUpscaleResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoUpscaleResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToHdrResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToHdrResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateCharacterPerformanceResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateCharacterPerformanceResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateSoundEffectResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateSoundEffectResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToAudioResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVideoToAudioResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateSpeechToSpeechResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateSpeechToSpeechResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToSpeechResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToSpeechResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMusicResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMusicResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVoiceDubbingResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVoiceDubbingResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateVoiceIsolationResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateVoiceIsolationResponseReasonCode?)
+
                     || typeToConvert == typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor)
 
                     || typeToConvert == typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor?)
@@ -3645,6 +4734,14 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.CreateGenerateAudioResponseVariant1EmptiedByItem?)
 
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemStatus)
+
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemStatus?)
+
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemOutputType)
+
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemOutputType?)
+
                     || typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemType)
 
                     || typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemType?)
@@ -3657,6 +4754,18 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.GetOrganizationWebappAuditLogsResponseAction?)
 
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemRole)
+
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemRole?)
+
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemStatus)
+
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemStatus?)
+
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemDeactivationReason)
+
+                    || typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemDeactivationReason?)
+
                     || typeToConvert == typeof(global::Runway.CreateOrganizationUsageResponseResultUsedCreditModel)
 
                     || typeToConvert == typeof(global::Runway.CreateOrganizationUsageResponseResultUsedCreditModel?)
@@ -3664,6 +4773,34 @@ namespace Runway
                     || typeToConvert == typeof(global::Runway.CreateOrganizationUsageResponseModel)
 
                     || typeToConvert == typeof(global::Runway.CreateOrganizationUsageResponseModel?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductAdResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductAdResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode?)
 
                     || typeToConvert == typeof(global::Runway.GetRoutersResponseDataItemSettingsModelsMode)
 
@@ -3735,7 +4872,59 @@ namespace Runway
 
                     || typeToConvert == typeof(global::Runway.GetWorkflowInvocationsResponseDiscriminatorStatus)
 
-                    || typeToConvert == typeof(global::Runway.GetWorkflowInvocationsResponseDiscriminatorStatus?);
+                    || typeToConvert == typeof(global::Runway.GetWorkflowInvocationsResponseDiscriminatorStatus?)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateTextToMeshResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateImageToMeshResponseReasonCode?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter?)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem)
+
+                    || typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelMedium)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelMedium?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntrieState)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntrieState?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntriePriceUnit)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntriePriceUnit?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntriePriceQuantityRounding)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntriePriceQuantityRounding?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntrieState)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntrieState?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceUnit)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceUnit?)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceQuantityRounding)
+
+                    || typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceQuantityRounding?)
+
+                    || typeToConvert == typeof(global::Runway.CreateAudioToAudioResponseReasonCode)
+
+                    || typeToConvert == typeof(global::Runway.CreateAudioToAudioResponseReasonCode?);
             }
 
             public override global::System.Text.Json.Serialization.JsonConverter CreateConverter(
@@ -3940,6 +5129,26 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateRealtimeSessionsRequestDiscriminatorModel?))
                 {
                     return new global::Runway.JsonConverters.CreateRealtimeSessionsRequestDiscriminatorModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVectorRequestIdeogramVectorVectorizationMode))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVectorRequestIdeogramVectorVectorizationModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVectorRequestIdeogramVectorVectorizationMode?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVectorRequestIdeogramVectorVectorizationModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVectorRequestDiscriminatorModel))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVectorRequestDiscriminatorModelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVectorRequestDiscriminatorModel?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVectorRequestDiscriminatorModelNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestGen45Ratio))
@@ -4302,6 +5511,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2PromptImagePromptImagePositionNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2Bitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2BitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2Bitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2BitrateNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2Ratio))
                 {
                     return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2RatioJsonConverter();
@@ -4322,6 +5541,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2FastPromptImagePromptImagePositionNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2FastBitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2FastBitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2FastBitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2FastBitrateNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2FastRatio))
                 {
                     return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2FastRatioJsonConverter();
@@ -4340,6 +5569,16 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImagePosition?))
                 {
                     return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2MiniPromptImagePromptImagePositionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniBitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2MiniBitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniBitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance2MiniBitrateNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance2MiniRatio))
@@ -4492,16 +5731,6 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateImageToVideoRequestKling4RatioNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestKling4FlashRatio))
-                {
-                    return new global::Runway.JsonConverters.CreateImageToVideoRequestKling4FlashRatioJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestKling4FlashRatio?))
-                {
-                    return new global::Runway.JsonConverters.CreateImageToVideoRequestKling4FlashRatioNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImagePosition))
                 {
                     return new global::Runway.JsonConverters.CreateImageToVideoRequestGeminiOmniFlash12PromptImagePromptImagePositionJsonConverter();
@@ -4520,6 +5749,136 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestGeminiOmniFlash12Ratio?))
                 {
                     return new global::Runway.JsonConverters.CreateImageToVideoRequestGeminiOmniFlash12RatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedResolution))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3HighspeedResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedResolution?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3HighspeedResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPosition))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPositionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPosition?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3HighspeedPromptImageVariant2ItemPositionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3HighspeedRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3HighspeedRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3HighspeedRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteResolution))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3LiteResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteResolution?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3LiteResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPosition))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPositionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPosition?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3LitePromptImageVariant2ItemPositionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3LiteRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHailuo3LiteRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHailuo3LiteRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePosition))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePositionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePosition?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance25FlashPromptImagePromptImagePositionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashOutputFormat))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance25FlashOutputFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashOutputFormat?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance25FlashOutputFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance25FlashRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestSeedance25FlashRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestSeedance25FlashRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImagePosition))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHappywanPromptImagePromptImagePositionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPromptImagePromptImagePosition?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHappywanPromptImagePromptImagePositionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHappywanRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHappywanRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePosition))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePositionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePosition?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHappywanPrimePromptImagePromptImagePositionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPrimeRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHappywanPrimeRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestHappywanPrimeRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoRequestHappywanPrimeRatioNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateImageToVideoRequestDiscriminatorModel))
@@ -4752,6 +6111,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateTextToVideoRequestKlingO3StandardRatioNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2Bitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2BitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2Bitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2BitrateNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2Ratio))
                 {
                     return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2RatioJsonConverter();
@@ -4762,6 +6131,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2RatioNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2FastBitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2FastBitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2FastBitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2FastBitrateNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2FastRatio))
                 {
                     return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2FastRatioJsonConverter();
@@ -4770,6 +6149,16 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2FastRatio?))
                 {
                     return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2FastRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniBitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2MiniBitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniBitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance2MiniBitrateNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance2MiniRatio))
@@ -4902,6 +6291,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateTextToVideoRequestKling4RatioNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestGeminiOmniFlash12RatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestGeminiOmniFlash12RatioNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestKling4FlashRatio))
                 {
                     return new global::Runway.JsonConverters.CreateTextToVideoRequestKling4FlashRatioJsonConverter();
@@ -4912,14 +6311,84 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateTextToVideoRequestKling4FlashRatioNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio))
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedResolution))
                 {
-                    return new global::Runway.JsonConverters.CreateTextToVideoRequestGeminiOmniFlash12RatioJsonConverter();
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHailuo3HighspeedResolutionJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestGeminiOmniFlash12Ratio?))
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedResolution?))
                 {
-                    return new global::Runway.JsonConverters.CreateTextToVideoRequestGeminiOmniFlash12RatioNullableJsonConverter();
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHailuo3HighspeedResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHailuo3HighspeedRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3HighspeedRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHailuo3HighspeedRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteResolution))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHailuo3LiteResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteResolution?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHailuo3LiteResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHailuo3LiteRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHailuo3LiteRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHailuo3LiteRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashOutputFormat))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance25FlashOutputFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashOutputFormat?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance25FlashOutputFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance25FlashRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestSeedance25FlashRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestSeedance25FlashRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHappywanRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHappywanRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHappywanRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHappywanRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHappywanPrimeRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestHappywanPrimeRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoRequestHappywanPrimeRatioNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateTextToVideoRequestDiscriminatorModel))
@@ -5052,6 +6521,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestKlingO3StandardReferencesPromptImagePositionNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2Bitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2BitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2Bitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2BitrateNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2Ratio))
                 {
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2RatioJsonConverter();
@@ -5062,6 +6541,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2RatioNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastBitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2FastBitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastBitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2FastBitrateNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastRatio))
                 {
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2FastRatioJsonConverter();
@@ -5070,6 +6559,16 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2FastRatio?))
                 {
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2FastRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniBitrate))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2MiniBitrateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniBitrate?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance2MiniBitrateNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance2MiniRatio))
@@ -5142,16 +6641,6 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestKling4RatioNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio))
-                {
-                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestKling4FlashRatioJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio?))
-                {
-                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestKling4FlashRatioNullableJsonConverter();
-                }
-
                 if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Mode))
                 {
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestGeminiOmniFlash12ModeJsonConverter();
@@ -5162,6 +6651,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestGeminiOmniFlash12ModeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Resolution))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestGeminiOmniFlash12ResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Resolution?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestGeminiOmniFlash12ResolutionNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Ratio))
                 {
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestGeminiOmniFlash12RatioJsonConverter();
@@ -5170,6 +6669,126 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestGeminiOmniFlash12Ratio?))
                 {
                     return new global::Runway.JsonConverters.CreateVideoToVideoRequestGeminiOmniFlash12RatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestKling4FlashRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestKling4FlashRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestKling4FlashRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedResolution))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHailuo3HighspeedResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedResolution?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHailuo3HighspeedResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHailuo3HighspeedRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3HighspeedRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHailuo3HighspeedRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteResolution))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHailuo3LiteResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteResolution?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHailuo3LiteResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHailuo3LiteRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHailuo3LiteRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHailuo3LiteRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashOutputFormat))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance25FlashOutputFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashOutputFormat?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance25FlashOutputFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashMode))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance25FlashModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashMode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance25FlashModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance25FlashRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestSeedance25FlashRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestSeedance25FlashRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanMode))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHappywanModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanMode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHappywanModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHappywanRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHappywanRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeMode))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHappywanPrimeModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeMode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHappywanPrimeModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHappywanPrimeRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestHappywanPrimeRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoRequestHappywanPrimeRatioNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateVideoToVideoRequestDiscriminatorModel))
@@ -5602,54 +7221,24 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateTextToImageRequestRecraftV41VectorRatioNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio))
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogramVectorQuality))
                 {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGemini25FlashRatioJsonConverter();
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogramVectorQualityJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio?))
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogramVectorQuality?))
                 {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGemini25FlashRatioNullableJsonConverter();
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogramVectorQualityNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio))
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstOutputFormat))
                 {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareRatioJsonConverter();
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstOutputFormatJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio?))
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstOutputFormat?))
                 {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareRatioNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality))
-                {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareQualityJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality?))
-                {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareQualityNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground))
-                {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareBackgroundJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground?))
-                {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareBackgroundNullableJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort))
-                {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareReasoningEffortJsonConverter();
-                }
-
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort?))
-                {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareReasoningEffortNullableJsonConverter();
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstOutputFormatNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstRatio))
@@ -5672,6 +7261,16 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstQualityNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstReasoningEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstReasoningEffortNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstBackground))
                 {
                     return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstBackgroundJsonConverter();
@@ -5682,14 +7281,194 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstBackgroundNullableJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort))
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareOutputFormat))
                 {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstReasoningEffortJsonConverter();
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareOutputFormatJsonConverter();
                 }
 
-                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26SunburstReasoningEffort?))
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareOutputFormat?))
                 {
-                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26SunburstReasoningEffortNullableJsonConverter();
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareOutputFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareReasoningEffortJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareReasoningEffort?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareReasoningEffortNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareBackgroundJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGptImage26FlareBackground?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGptImage26FlareBackgroundNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersResolution))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream5ProLayersResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersResolution?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream5ProLayersResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOutputFormat))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream5ProLayersOutputFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOutputFormat?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream5ProLayersOutputFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOptimizePromptMode))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream5ProLayersOptimizePromptModeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream5ProLayersOptimizePromptMode?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream5ProLayersOptimizePromptModeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55Ratio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55RatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55Ratio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55RatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55OutputFormat))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55OutputFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55OutputFormat?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55OutputFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55Background))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55BackgroundJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55Background?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55BackgroundNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55LayersResolution))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55LayersResolutionJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55LayersResolution?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55LayersResolutionNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55LayersOutputFormat))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55LayersOutputFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestSeedream55LayersOutputFormat?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestSeedream55LayersOutputFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestMinimaxH3ImageRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestMinimaxH3ImageRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestMinimaxH3ImageRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestMinimaxH3ImageRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGemini25FlashRatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestGemini25FlashRatio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestGemini25FlashRatioNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Quality))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogram46QualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Quality?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogram46QualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46MagicPrompt))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogram46MagicPromptJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46MagicPrompt?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogram46MagicPromptNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Background))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogram46BackgroundJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Background?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogram46BackgroundNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Ratio))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogram46RatioJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestIdeogram46Ratio?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageRequestIdeogram46RatioNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateTextToImageRequestDiscriminatorModel))
@@ -6012,6 +7791,26 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateTextToSpeechRequestElevenV3ApplyTextNormalizationNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetId))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetIdJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetId?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToSpeechRequestElevenV4TurboVoiceRunwayPresetVoicePresetIdNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorType))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorType?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToSpeechRequestElevenV4TurboVoiceDiscriminatorTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestDiscriminatorModel))
                 {
                     return new global::Runway.JsonConverters.CreateTextToSpeechRequestDiscriminatorModelJsonConverter();
@@ -6020,6 +7819,16 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateTextToSpeechRequestDiscriminatorModel?))
                 {
                     return new global::Runway.JsonConverters.CreateTextToSpeechRequestDiscriminatorModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMusicRequestDiscriminatorModel))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMusicRequestDiscriminatorModelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMusicRequestDiscriminatorModel?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMusicRequestDiscriminatorModelNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.CreateVoiceDubbingRequestElevenVoiceDubbingTargetLang))
@@ -6422,6 +8231,236 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateWorkflowsRequestNodeOutputsDiscriminatorTypeNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshRequestTripo3dH31TextureQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshRequestTripo3dH31TextureQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshRequestTripo3dH31TextureQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshRequestTripo3dH31TextureQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshRequestTripo3dH31GeometryQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshRequestTripo3dH31GeometryQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshRequestTripo3dH31GeometryQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshRequestTripo3dH31GeometryQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshRequestHunyuan3d31ProGenerateType))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshRequestHunyuan3d31ProGenerateTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshRequestHunyuan3d31ProGenerateType?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshRequestHunyuan3d31ProGenerateTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshRequestDiscriminatorModel))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshRequestDiscriminatorModelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshRequestDiscriminatorModel?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshRequestDiscriminatorModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31TextureQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31TextureQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31GeometryQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31GeometryQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31GeometryQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31GeometryQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImageType))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31ReferenceImageTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31ReferenceImageType?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31ReferenceImageTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureAlignment))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31TextureAlignmentJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31TextureAlignment?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31TextureAlignmentNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31Orientation))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31OrientationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestTripo3dH31Orientation?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestTripo3dH31OrientationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProGenerateType))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestHunyuan3d31ProGenerateTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProGenerateType?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestHunyuan3d31ProGenerateTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImageType))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestHunyuan3d31ProReferenceImageTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestHunyuan3d31ProReferenceImageType?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestHunyuan3d31ProReferenceImageTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestDiscriminatorModel))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestDiscriminatorModelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshRequestDiscriminatorModel?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshRequestDiscriminatorModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextGeometryQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextGeometryQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextGeometryQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextTextureQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextTextureQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextTextureAlignmentJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextTextureAlignment?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextTextureAlignmentNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextOrientationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromTextOrientation?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromTextOrientationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageType?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesReferenceImageTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesGeometryQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesTextureQualityJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureQuality?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesTextureQualityNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignmentJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignment?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesTextureAlignmentNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesOrientationJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshRequestInputFromReferenceImagesOrientation?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshRequestInputFromReferenceImagesOrientationNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateAudioToAudioRequestSeedAudio15OutputFormat))
+                {
+                    return new global::Runway.JsonConverters.CreateAudioToAudioRequestSeedAudio15OutputFormatJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateAudioToAudioRequestSeedAudio15OutputFormat?))
+                {
+                    return new global::Runway.JsonConverters.CreateAudioToAudioRequestSeedAudio15OutputFormatNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateAudioToAudioRequestDiscriminatorModel))
+                {
+                    return new global::Runway.JsonConverters.CreateAudioToAudioRequestDiscriminatorModelJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateAudioToAudioRequestDiscriminatorModel?))
+                {
+                    return new global::Runway.JsonConverters.CreateAudioToAudioRequestDiscriminatorModelNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.GetDocumentsSort))
                 {
                     return new global::Runway.JsonConverters.GetDocumentsSortJsonConverter();
@@ -6440,6 +8479,26 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.GetDocumentsOrder?))
                 {
                     return new global::Runway.JsonConverters.GetDocumentsOrderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogIncludeSchema))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogIncludeSchemaJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogIncludeSchema?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogIncludeSchemaNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogIncludePrice))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogIncludePriceJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogIncludePrice?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogIncludePriceNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.GetAvatarsResponseDataItemAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId))
@@ -6892,6 +8951,166 @@ namespace Runway
                     return new global::Runway.JsonConverters.GetTasksResponseDiscriminatorStatusNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.CreateImageToVectorResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVectorResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVectorResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVectorResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToVideoResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToVideoResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToVideoResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToVideoResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToVideoResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToVideoResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToImageResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToImageResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageUpscaleResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateImageUpscaleResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageUpscaleResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageUpscaleResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoUpscaleResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoUpscaleResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoUpscaleResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoUpscaleResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToHdrResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToHdrResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToHdrResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToHdrResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateCharacterPerformanceResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateCharacterPerformanceResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateCharacterPerformanceResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateCharacterPerformanceResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateSoundEffectResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateSoundEffectResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateSoundEffectResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateSoundEffectResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToAudioResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToAudioResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVideoToAudioResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVideoToAudioResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateSpeechToSpeechResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateSpeechToSpeechResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateSpeechToSpeechResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateSpeechToSpeechResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToSpeechResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToSpeechResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToSpeechResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToSpeechResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMusicResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMusicResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMusicResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMusicResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVoiceDubbingResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateVoiceDubbingResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVoiceDubbingResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVoiceDubbingResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVoiceIsolationResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateVoiceIsolationResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateVoiceIsolationResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateVoiceIsolationResponseReasonCodeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeFor))
                 {
                     return new global::Runway.JsonConverters.CreateGenerateVideoResponseRoutingResolvedSettingsOptimizeForJsonConverter();
@@ -7002,6 +9221,26 @@ namespace Runway
                     return new global::Runway.JsonConverters.CreateGenerateAudioResponseVariant1EmptiedByItemNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemStatus))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappUsageResponseDataItemStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemStatus?))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappUsageResponseDataItemStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemOutputType))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappUsageResponseDataItemOutputTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemOutputType?))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappUsageResponseDataItemOutputTypeNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.GetOrganizationWebappUsageResponseDataItemType))
                 {
                     return new global::Runway.JsonConverters.GetOrganizationWebappUsageResponseDataItemTypeJsonConverter();
@@ -7032,6 +9271,36 @@ namespace Runway
                     return new global::Runway.JsonConverters.GetOrganizationWebappAuditLogsResponseActionNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemRole))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappMembersResponseDataItemRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemRole?))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappMembersResponseDataItemRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemStatus))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappMembersResponseDataItemStatusJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemStatus?))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappMembersResponseDataItemStatusNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemDeactivationReason))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappMembersResponseDataItemDeactivationReasonJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetOrganizationWebappMembersResponseDataItemDeactivationReason?))
+                {
+                    return new global::Runway.JsonConverters.GetOrganizationWebappMembersResponseDataItemDeactivationReasonNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Runway.CreateOrganizationUsageResponseResultUsedCreditModel))
                 {
                     return new global::Runway.JsonConverters.CreateOrganizationUsageResponseResultUsedCreditModelJsonConverter();
@@ -7050,6 +9319,76 @@ namespace Runway
                 if (typeToConvert == typeof(global::Runway.CreateOrganizationUsageResponseModel?))
                 {
                     return new global::Runway.JsonConverters.CreateOrganizationUsageResponseModelNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesAdLocalizationResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesAdLocalizationResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesAdLocalizationResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesMarketingStockImageResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesMarketingStockImageResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesMarketingStockImageResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductAdResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductAdResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductAdResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductAdResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductCampaignImageResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductCampaignImageResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductCampaignImageResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductSwapResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductSwapResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductSwapResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesMultiShotVideoResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesMultiShotVideoResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesMultiShotVideoResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductUgcResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateRecipesProductUgcResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateRecipesProductUgcResponseReasonCodeNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Runway.GetRoutersResponseDataItemSettingsModelsMode))
@@ -7231,6 +9570,136 @@ namespace Runway
                 {
                     return new global::Runway.JsonConverters.GetWorkflowInvocationsResponseDiscriminatorStatusNullableJsonConverter();
                 }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateTextToMeshResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateTextToMeshResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateImageToMeshResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateImageToMeshResponseReasonCodeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeForJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeFor?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseRoutingResolvedSettingsOptimizeForNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseVariant1PipelineItemFilterJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1PipelineItemFilter?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseVariant1PipelineItemFilterNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseVariant1EmptiedByItemJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateGenerateMeshResponseVariant1EmptiedByItem?))
+                {
+                    return new global::Runway.JsonConverters.CreateGenerateMeshResponseVariant1EmptiedByItemNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelMedium))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseModelMediumJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelMedium?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseModelMediumNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntrieState))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseModelEntrieStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntrieState?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseModelEntrieStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntriePriceUnit))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseModelEntriePriceUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntriePriceUnit?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseModelEntriePriceUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntriePriceQuantityRounding))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseModelEntriePriceQuantityRoundingJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseModelEntriePriceQuantityRounding?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseModelEntriePriceQuantityRoundingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntrieState))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseUngroupedEntrieStateJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntrieState?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseUngroupedEntrieStateNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceUnit))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseUngroupedEntriePriceUnitJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceUnit?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseUngroupedEntriePriceUnitNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceQuantityRounding))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseUngroupedEntriePriceQuantityRoundingJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.GetModelCatalogResponseUngroupedEntriePriceQuantityRounding?))
+                {
+                    return new global::Runway.JsonConverters.GetModelCatalogResponseUngroupedEntriePriceQuantityRoundingNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateAudioToAudioResponseReasonCode))
+                {
+                    return new global::Runway.JsonConverters.CreateAudioToAudioResponseReasonCodeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Runway.CreateAudioToAudioResponseReasonCode?))
+                {
+                    return new global::Runway.JsonConverters.CreateAudioToAudioResponseReasonCodeNullableJsonConverter();
+                }
                 throw new global::System.NotSupportedException($"No generated enum converter is registered for '{typeToConvert}'.");
             }
         }
@@ -7238,7 +9707,7 @@ namespace Runway
         private sealed class LazyChunkResolver : global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver
         {
             private readonly object _gate = new();
-            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[5];
+            private readonly global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[] _resolvers = new global::System.Text.Json.Serialization.Metadata.IJsonTypeInfoResolver?[6];
 
             public global::System.Text.Json.Serialization.Metadata.JsonTypeInfo? GetTypeInfo(
                 global::System.Type type,
@@ -7283,6 +9752,8 @@ namespace Runway
                     3 => new SourceGenerationContextChunk3(new global::System.Text.Json.JsonSerializerOptions()),
 
                     4 => new SourceGenerationContextChunk4(new global::System.Text.Json.JsonSerializerOptions()),
+
+                    5 => new SourceGenerationContextChunk5(new global::System.Text.Json.JsonSerializerOptions()),
                     _ => throw new global::System.ArgumentOutOfRangeException(nameof(index)),
                 };
             }

@@ -42,7 +42,7 @@ namespace Runway
         public int? OutputCount { get; set; }
 
         /// <summary>
-        /// A seed for reproducible generation. Only gen4_image and gen4_image_turbo accept this field.
+        /// A seed for reproducible generation. Models that do not accept a seed, or whose seed range does not include this value, are excluded.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("seed")]
         public int? Seed { get; set; }
@@ -78,7 +78,7 @@ namespace Runway
         /// Number of images to generate (1-10). Models that cannot produce the exact count are excluded and cost scales with this value.
         /// </param>
         /// <param name="seed">
-        /// A seed for reproducible generation. Only gen4_image and gen4_image_turbo accept this field.
+        /// A seed for reproducible generation. Models that do not accept a seed, or whose seed range does not include this value, are excluded.
         /// </param>
         /// <param name="contentModeration">
         /// Settings that affect the behavior of the content moderation system.

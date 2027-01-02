@@ -16,12 +16,12 @@ namespace Runway
         public string Type { get; set; } = "runway-live-preset";
 
         /// <summary>
-        /// The preset voice identifier.
+        /// The preset voice identifier. New voices may be added over time.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("presetId")]
-        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Runway.JsonConverters.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetIdJsonConverter))]
+        [global::System.Text.Json.Serialization.JsonConverter(typeof(global::Runway.JsonConverters.AnyOfJsonConverter<global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string>))]
         [global::System.Text.Json.Serialization.JsonRequired]
-        public required global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId PresetId { get; set; }
+        public required global::Runway.AnyOf<global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string> PresetId { get; set; }
 
         /// <summary>
         /// The display name of the voice.
@@ -47,7 +47,7 @@ namespace Runway
         /// Initializes a new instance of the <see cref="PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse" /> class.
         /// </summary>
         /// <param name="presetId">
-        /// The preset voice identifier.
+        /// The preset voice identifier. New voices may be added over time.
         /// </param>
         /// <param name="name">
         /// The display name of the voice.
@@ -60,7 +60,7 @@ namespace Runway
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponse(
-            global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId presetId,
+            global::Runway.AnyOf<global::Runway.PatchAvatarsResponseAvatarProcessingVoiceRunwayLivePresetVoiceResponsePresetId?, string> presetId,
             string name,
             string description,
             string type = "runway-live-preset")

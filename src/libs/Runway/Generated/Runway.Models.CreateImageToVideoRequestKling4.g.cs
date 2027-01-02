@@ -55,6 +55,12 @@ namespace Runway
         public string Model { get; set; } = "kling_4";
 
         /// <summary>
+        /// Generate 10-bit HDR output. Requires a 1080p or 4K ratio. Additional charges apply per output second. Defaults to false.
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("hdr")]
+        public bool? Hdr { get; set; }
+
+        /// <summary>
         /// Additional properties that are not explicitly defined in the schema
         /// </summary>
         [global::System.Text.Json.Serialization.JsonExtensionData]
@@ -81,6 +87,9 @@ namespace Runway
         /// <param name="referenceVideos">
         /// Up to 5 videos whose style, motion or camera work should guide the output, together at most 30 seconds long.
         /// </param>
+        /// <param name="hdr">
+        /// Generate 10-bit HDR output. Requires a 1080p or 4K ratio. Additional charges apply per output second. Defaults to false.
+        /// </param>
         /// <param name="model"></param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
@@ -92,6 +101,7 @@ namespace Runway
             int? duration,
             global::System.Collections.Generic.IList<global::Runway.CreateImageToVideoRequestKling4Reference>? references,
             global::System.Collections.Generic.IList<object>? referenceVideos,
+            bool? hdr,
             string model = "kling_4")
         {
             this.PromptImage = promptImage;
@@ -101,6 +111,7 @@ namespace Runway
             this.References = references;
             this.ReferenceVideos = referenceVideos;
             this.Model = model;
+            this.Hdr = hdr;
         }
 
         /// <summary>

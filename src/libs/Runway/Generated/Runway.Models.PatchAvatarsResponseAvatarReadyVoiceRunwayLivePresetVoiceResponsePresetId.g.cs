@@ -4,7 +4,7 @@
 namespace Runway
 {
     /// <summary>
-    /// The preset voice identifier.
+    ///
     /// </summary>
     public enum PatchAvatarsResponseAvatarReadyVoiceRunwayLivePresetVoiceResponsePresetId
     {
