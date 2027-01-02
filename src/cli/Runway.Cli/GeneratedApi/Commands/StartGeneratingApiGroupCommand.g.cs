@@ -11,12 +11,17 @@ internal static partial class StartGeneratingApiGroupCommand
     public static Command Create()
     {
         var command = new Command(@"start-generating", @"Start generating endpoint commands.");
+                         command.Subcommands.Add(StartGeneratingCreateAudioToAudioCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateCharacterPerformanceCommandApiCommand.Create());
+                         command.Subcommands.Add(StartGeneratingCreateImageToMeshCommandApiCommand.Create());
+                         command.Subcommands.Add(StartGeneratingCreateImageToVectorCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateImageToVideoCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateImageUpscaleCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateSoundEffectCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateSpeechToSpeechCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateTextToImageCommandApiCommand.Create());
+                         command.Subcommands.Add(StartGeneratingCreateTextToMeshCommandApiCommand.Create());
+                         command.Subcommands.Add(StartGeneratingCreateTextToMusicCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateTextToSpeechCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateTextToVideoCommandApiCommand.Create());
                          command.Subcommands.Add(StartGeneratingCreateVideoToAudioCommandApiCommand.Create());
